@@ -148,9 +148,9 @@ function card(p, opt = {}) {
     p.match === 'unresolved' ? p.match_note : '',
     p.prior_hours_note ? 'Earlier note: ' + p.prior_hours_note : '',
     p.notes || '',
-    p.alt_phone ? 'Other phone: ' + p.alt_phone : '',
-  ].filter(Boolean).map((n) => `<p class="note">${esc(n)}</p>`).join('');
-  const call = p.phone ? `<a class="btn" href="${esc(telHref(p.phone))}">Call</a>` : '';
+  ].filter(Boolean).map((n) => `<p class="note">${esc(n)}</p>`).join('')
+    + (p.alt_phone ? `<p class="note">Other phone: <a href="${esc(telHref(p.alt_phone))}">${esc(p.alt_phone)}</a></p>` : '');
+  const call = p.phone ? `<a class="btn" href="${esc(telHref(p.phone))}">Call ${esc(p.phone)}</a>` : '';
   const stop = opt.dest ? `<a class="btn primary" href="${esc(addStop(p, opt.dest))}">Add as stop</a>` : `<a class="btn primary" href="${esc(directionsTo(p))}">Go</a>`;
   return `<article class="card${been ? ' been' : ''}">
     <div class="main">
@@ -162,11 +162,96 @@ function card(p, opt = {}) {
     </div>${time}
     <div class="actions">${stop}${call}<a class="btn" href="${esc(p.maps_url)}">Maps</a>
       <button class="btn been-btn" data-been="${esc(p.id)}" aria-pressed="${been ? 'true' : 'false'}">${been ? '✓ Been there' : 'Been there'}</button></div>
-    ${p.phone ? `<p class="phone-text">${esc(p.phone)}</p>` : ''}
     <details><summary>Hours and notes</summary>${hours}${notes}<p class="note">Checked ${esc(p.checked)}.</p></details>
   </article>`;
 }
 const visible = (p) => !(S.hideBeen && S.visited[p.id]);
+
+/* ---------- maps ---------- */
+const KANSAS = [[36.99, -102.05], [40.0, -94.6]];
+const PIN = { open: '#16893f', soon: '#d08a00', closed: '#c62f26', unknown: '#7b8794' };
+const tiles = () => L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  maxZoom: 19, attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
+});
+const pinStyle = (state, been) => ({ radius: 9, color: '#ffffff', weight: 2, opacity: been ? 0.6 : 1, fillColor: PIN[state], fillOpacity: been ? 0.35 : 0.95 });
+function popup(p, st, dest) {
+  const been = S.visited[p.id];
+  const go = dest ? `<a class="btn primary" href="${esc(addStop(p, dest))}">Add as stop</a>` : `<a class="btn primary" href="${esc(directionsTo(p))}">Go</a>`;
+  return `<h3>${esc(p.name)}</h3>
+    <p class="where">${esc(p.address || p.city + ', KS')}</p>
+    <p class="food">${esc(p.cuisine)}</p>
+    <p class="status ${st.state}">${esc(st.text)}</p>
+    <p class="why">${esc(why(p))}</p>
+    <div class="actions">${go}${p.phone ? `<a class="btn" href="${esc(telHref(p.phone))}">Call ${esc(p.phone)}</a>` : ''}<a class="btn" href="${esc(p.maps_url)}">Maps</a>
+    <button class="btn been-btn" data-been="${esc(p.id)}" aria-pressed="${been ? 'true' : 'false'}">${been ? '✓ Been there' : 'Been there'}</button></div>`;
+}
+function meDot(layer) {
+  if (!S.me) return;
+  L.circleMarker([S.me.lat, S.me.lng], { radius: 14, stroke: false, fillColor: '#1a73e8', fillOpacity: 0.18, interactive: false }).addTo(layer);
+  L.circleMarker([S.me.lat, S.me.lng], { radius: 7, color: '#ffffff', weight: 3, fillColor: '#1a73e8', fillOpacity: 1 }).bindTooltip('You').addTo(layer);
+}
+
+const M = { map: null, layer: null, placed: false };
+function renderMap() {
+  if (!window.L) { $('#map').innerHTML = '<p class="empty">The map couldn\'t load.</p>'; return; }
+  if (!M.map) {
+    M.map = L.map('map', { zoomSnap: 0.5 }).fitBounds(KANSAS);
+    tiles().addTo(M.map);
+    M.layer = L.layerGroup().addTo(M.map);
+  }
+  M.layer.clearLayers();
+  const now = Date.now();
+  for (const p of S.places) {
+    if (!visible(p)) continue;
+    const st = statusAt(p, now);
+    L.circleMarker([p.lat, p.lng], pinStyle(st.state, !!S.visited[p.id])).bindPopup(() => popup(p, st)).addTo(M.layer);
+  }
+  meDot(M.layer);
+  setTimeout(() => {
+    M.map.invalidateSize();
+    if (!M.placed && S.me) { M.map.setView([S.me.lat, S.me.lng], 9); M.placed = true; }
+  }, 0);
+}
+async function mapCenterMe() {
+  const msg = $('#map-msg');
+  msg.className = 'msg'; msg.textContent = 'Finding you…';
+  try { S.me = await locate(); } catch (e) {
+    msg.className = 'msg warn';
+    msg.textContent = e && e.code === 1 ? 'Location is blocked. Allow it for this site in Chrome settings.' : 'Couldn\'t get your location. Try again.';
+    return;
+  }
+  msg.textContent = '';
+  M.placed = true;
+  renderMap();
+  M.map.setView([S.me.lat, S.me.lng], 10);
+}
+
+const T = { map: null, layer: null };
+function renderTripMap(rows) {
+  const el = $('#trip-map');
+  if (!window.L || !S.trip) { el.hidden = true; return; }
+  el.hidden = false;
+  if (!T.map) {
+    T.map = L.map(el, { scrollWheelZoom: false, zoomSnap: 0.5 });
+    tiles().addTo(T.map);
+    T.layer = L.layerGroup().addTo(T.map);
+  }
+  T.layer.clearLayers();
+  const { dest, origin, line, depart } = S.trip;
+  const path = line || [[origin.lat, origin.lng], [dest.lat, dest.lng]];
+  L.polyline(path, { color: '#1b4d8f', weight: 5, opacity: 0.75, dashArray: line ? null : '8 10' }).addTo(T.layer);
+  L.circleMarker([dest.lat, dest.lng], { radius: 8, color: '#ffffff', weight: 3, fillColor: '#141a22', fillOpacity: 1 }).bindTooltip(dest.label).addTo(T.layer);
+  for (const r of rows) {
+    const st = statusAt(r.p, depart + r.to * 1000);
+    const txt = `Arrive ~${localTime(depart + r.to * 1000)} · ${st.state === 'closed' ? st.text.replace('Closed', 'Closed when you arrive') : st.text} · +${fmtMin(r.detour)}`;
+    L.circleMarker([r.p.lat, r.p.lng], pinStyle(st.state, !!S.visited[r.p.id])).bindPopup(() => popup(r.p, { state: st.state, text: txt }, dest)).addTo(T.layer);
+  }
+  meDot(T.layer);
+  setTimeout(() => {
+    T.map.invalidateSize();
+    if (!S.trip.fitted) { T.map.fitBounds(L.latLngBounds(path).pad(0.1)); S.trip.fitted = true; }
+  }, 0);
+}
 
 /* ---------- Near me ---------- */
 async function runNear() {
@@ -261,7 +346,10 @@ async function runTrip(dest) {
   // Generous straight-line prefilter; the routing service decides.
   const cand = S.places.map((p) => ({ p, extra: miles(O, p) + miles(p, D) - direct }))
     .filter((c) => c.extra < 55).sort((a, b) => a.extra - b.extra).slice(0, 90);
-  let rows = [], base, est = false;
+  let rows = [], base, est = false, line = null;
+  const routeReq = getJSON(`${OSRM}/route/v1/driving/${O.lng.toFixed(5)},${O.lat.toFixed(5)};${D.lng.toFixed(5)},${D.lat.toFixed(5)}?overview=simplified&geometries=geojson`)
+    .then((j) => { line = j.routes[0].geometry.coordinates.map(([lng, lat]) => [lat, lng]); })
+    .catch(() => {});
   try {
     const n = cand.length;
     const coords = [O, D, ...cand.map((c) => c.p)];
@@ -278,12 +366,13 @@ async function runTrip(dest) {
     base = estSec(direct);
     rows = cand.map((c) => ({ p: c.p, to: estSec(miles(O, c.p)), detour: estSec(c.extra), mi: miles(O, c.p) * 1.3 }));
   }
-  S.trip = { dest, rows, base, est, depart: departMs() };
+  await routeReq;
+  S.trip = { dest, origin: O, line, rows, base, est, depart: departMs(), fitted: false };
   renderTrip();
 }
 function renderTrip() {
   const msg = $('#trip-msg'), box = $('#trip-list');
-  if (!S.trip) { box.innerHTML = ''; showRecent(); return; }
+  if (!S.trip) { box.innerHTML = ''; $('#trip-map').hidden = true; showRecent(); return; }
   const { dest, base, est, depart } = S.trip;
   const tilde = est ? '~' : '';
   const rows = S.trip.rows.filter((r) => r.detour <= S.maxDetour * 60 && visible(r.p)).sort((a, b) => a.to - b.to);
@@ -301,6 +390,7 @@ function renderTrip() {
       time: `<b class="plus">+${tilde}${fmtMin(r.detour)}</b><span>${tilde}${fmtMin(r.to)} away</span>`,
     });
   }).join('') || '<p class="empty">None of your saved places are that close to this route. Try a bigger limit.</p>';
+  renderTripMap(rows);
 }
 
 /* ---------- All ---------- */
@@ -318,12 +408,13 @@ function renderAll() {
 
 /* ---------- shell ---------- */
 function render() {
-  for (const t of ['near', 'trip', 'all']) {
+  for (const t of ['near', 'trip', 'map', 'all']) {
     $('#view-' + t).hidden = S.tab !== t;
     $('#tab-' + t).setAttribute('aria-selected', String(S.tab === t));
   }
   if (S.tab === 'near') renderNear();
   if (S.tab === 'trip') renderTrip();
+  if (S.tab === 'map') renderMap();
   if (S.tab === 'all') renderAll();
 }
 
@@ -332,6 +423,7 @@ function wire() {
     S.tab = b.dataset.tab; store.set('tab', S.tab); render(); window.scrollTo(0, 0);
   }));
   $('#near-go').addEventListener('click', runNear);
+  $('#map-me').addEventListener('click', mapCenterMe);
   $('#near-more').addEventListener('click', () => { S.nearShown += NEAR_PAGE; renderNear(); });
   $('#trip-form').addEventListener('submit', (e) => {
     e.preventDefault();
@@ -403,6 +495,7 @@ async function start() {
   try {
     const perm = await navigator.permissions.query({ name: 'geolocation' });
     if (perm.state === 'granted' && S.tab === 'near') runNear();
+    if (perm.state === 'granted' && S.tab === 'map') mapCenterMe();
   } catch { /* permissions API unavailable */ }
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
 }

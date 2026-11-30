@@ -12,6 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@600;800&display=swap">
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -23,6 +24,7 @@
   <nav class="tabs" role="tablist">
     <button role="tab" id="tab-near" data-tab="near">Near me</button>
     <button role="tab" id="tab-trip" data-tab="trip">On my way</button>
+    <button role="tab" id="tab-map" data-tab="map">Map</button>
     <button role="tab" id="tab-all" data-tab="all">All</button>
   </nav>
 </header>
@@ -61,7 +63,23 @@
       <input id="trip-leave" type="time"><small class="msg">blank = now</small></span>
     </div>
     <p id="trip-msg" class="msg"></p>
+    <div id="trip-map" class="map trip" hidden></div>
     <div id="trip-list" class="list"></div>
+  </section>
+
+  <section id="view-map" class="view" hidden>
+    <div id="map" class="map full"></div>
+    <div class="map-bar">
+      <p class="legend">
+        <span><i style="background:var(--pin-open)"></i>Open now</span>
+        <span><i style="background:var(--pin-soon)"></i>Closing soon</span>
+        <span><i style="background:var(--pin-closed)"></i>Closed</span>
+        <span><i style="background:var(--pin-unknown)"></i>Hours unknown</span>
+        <span><i class="faded" style="background:var(--pin-open)"></i>Been there</span>
+      </p>
+      <button id="map-me" class="btn">Center on me</button>
+    </div>
+    <p id="map-msg" class="msg"></p>
   </section>
 
   <section id="view-all" class="view" hidden>
@@ -81,9 +99,10 @@
     <button id="backup-save" class="link">Save backup of "been there"</button>
     <label class="link">Restore backup<input id="backup-load" type="file" accept="application/json,.json" hidden></label>
   </p>
-  <p class="credit">Drive times by OSRM, place search by Photon, both using © OpenStreetMap contributors.</p>
+  <p class="credit">Maps, drive times (OSRM) and place search (Photon) use data © OpenStreetMap contributors. Map display by Leaflet.</p>
 </footer>
 
+<script src="vendor/leaflet/leaflet.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
