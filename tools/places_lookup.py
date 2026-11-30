@@ -1,7 +1,10 @@
 """One Text Search (New) call per restaurant; saves raw responses.
 
 The API key is injected by the environment's network proxy, so none is set here.
-Usage: python3 places_lookup.py <master.csv> <out.json> [place_id ...]
+Usage: python3 places_lookup.py <master.csv> <out.json> [--all | place_id ...]
+  no ids: look up only places not already in <out.json> (new additions)
+  ids:    look up just those places again
+  --all:  look up every place again (the monthly refresh)
 """
 import csv
 import json
@@ -42,7 +45,8 @@ def query_for(row):
 
 def main():
     src, out = sys.argv[1], sys.argv[2]
-    only = set(sys.argv[3:])
+    refresh_all = "--all" in sys.argv[3:]
+    only = set(a for a in sys.argv[3:] if a != "--all")
     with open(src, encoding="utf-8-sig") as f:
         rows = list(csv.DictReader(f))
     results = {}
@@ -56,7 +60,7 @@ def main():
         pid = row["place_id"]
         if only and pid not in only:
             continue
-        if not only and pid in results:
+        if not only and not refresh_all and pid in results:
             continue
         q = query_for(row)
         r = requests.post(

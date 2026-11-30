@@ -121,7 +121,7 @@ const localTime = (ms) => new Date(ms).toLocaleTimeString([], { hour: 'numeric',
 /* ---------- formatting ---------- */
 const fmtMin = (sec) => { const m = Math.max(1, Math.round(sec / 60)); return m < 60 ? `${m} min` : `${Math.floor(m / 60)} hr${m % 60 ? ' ' + (m % 60) + ' min' : ''}`; };
 const fmtMi = (mi) => (mi < 10 ? mi.toFixed(1) : Math.round(mi)) + ' mi';
-const why = (p) => p.sources.map((s) => `${s.label} #${s.rank}`).join(' · ');
+const why = (p) => p.sources.map((s) => (s.rank ? `${s.label} #${s.rank}` : s.label)).join(' · ');
 const telHref = (ph) => 'tel:+1' + ph.replace(/\D/g, '');
 const today = () => new Date().toLocaleDateString('en-CA');
 

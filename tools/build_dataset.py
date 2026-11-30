@@ -8,7 +8,7 @@ import re
 import sys
 from difflib import SequenceMatcher
 
-CHECKED = "2026-11-30"
+CHECKED = __import__("datetime").date.today().isoformat()
 
 # Google's top hit was not the listed business; keep these at town level.
 UNRESOLVED = {
@@ -48,8 +48,18 @@ def main():
     src, raw_path, towns_path, out_path = sys.argv[1:5]
     with open(src, encoding="utf-8-sig") as f:
         rows = list(csv.DictReader(f))
-    raw = json.load(open(raw_path))
-    towns = json.load(open(towns_path))
+    def load(path, default):
+        try:
+            with open(path) as f:
+                return json.load(f)
+        except FileNotFoundError:
+            return default
+
+    # Raw Google responses are not committed, so a fresh session may only have
+    # lookups for new places; everything else is carried over from places.json.
+    raw = load(raw_path, {})
+    towns = load(towns_path, {})
+    existing = {p["id"]: p for p in load(out_path, {"places": []})["places"]}
 
     places = []
     for row in rows:
@@ -59,6 +69,9 @@ def main():
             for col, label in SOURCE_LABELS.items()
             if row[col].strip()
         ]
+        if not sources:
+            # Places added later: `sources` holds free text, e.g. "Recommended by Dave".
+            sources = [{"label": s.strip(), "rank": None} for s in row["sources"].split("|") if s.strip()]
         rec = {
             "id": pid,
             "name": row["name"],
@@ -68,6 +81,17 @@ def main():
             "notes": None if row["notes"] == GENERIC_NOTE else (row["notes"] or None),
             "checked": CHECKED,
         }
+
+        fresh = (UNRESOLVED[pid][0] in towns) if pid in UNRESOLVED else bool(
+            raw.get(pid, {}).get("response", {}).get("places"))
+        if not fresh:
+            if pid in existing:
+                old = existing[pid]
+                old.update({k: rec[k] for k in ("name", "city", "sources", "prior_hours_note", "notes")})
+                places.append(old)
+            else:
+                print(f"WARNING: no Google data for {pid} {row['name']}; run places_lookup.py first")
+            continue
 
         if pid in UNRESOLVED:
             town, why = UNRESOLVED[pid]
@@ -149,7 +173,7 @@ def main():
                 p[k] = v
 
     with open(out_path, "w") as f:
-        json.dump({"checked": CHECKED, "places": places}, f, indent=1, ensure_ascii=False)
+        json.dump({"checked": max(p["checked"] for p in places), "places": places}, f, indent=1, ensure_ascii=False)
     from collections import Counter
     print(len(places), "places;", Counter(p["match"] for p in places))
     print("no phone:", [p["name"] for p in places if not p["phone"]])
