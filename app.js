@@ -173,50 +173,97 @@ function card(p, opt = {}) {
 }
 const visible = (p) => !(S.hideBeen && S.visited[p.id]);
 
-/* ---------- maps ---------- */
-const KANSAS = [[36.99, -102.05], [40.0, -94.6]];
+/* ---------- maps (Google Maps JavaScript API) ---------- */
+const KANSAS = { south: 36.99, west: -102.05, north: 40.0, east: -94.6 };
 const PIN = { open: '#16893f', soon: '#d08a00', closed: '#c62f26', unknown: '#7b8794' };
-const tiles = () => L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-  maxZoom: 19, attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
-});
-const pinStyle = (state, been) => ({ radius: 9, color: '#ffffff', weight: 2, opacity: been ? 0.6 : 1, fillColor: PIN[state], fillOpacity: been ? 0.35 : 0.95 });
+const G = { lib: null, loading: null, failed: false };
+const mapKey = () => store.get('gmapsKey', '');
+
+function loadGoogle() {
+  if (G.lib) return Promise.resolve(G.lib);
+  if (G.loading) return G.loading;
+  const key = mapKey();
+  if (!key) return Promise.reject(new Error('nokey'));
+  G.loading = new Promise((resolve, reject) => {
+    window.gm_authFailure = () => { G.failed = true; renderMap(); renderTripMap(null); };
+    window.__rsMapsReady = async () => {
+      try {
+        const [core, maps, marker] = await Promise.all(['core', 'maps', 'marker'].map((l) => google.maps.importLibrary(l)));
+        G.lib = { LatLngBounds: core.LatLngBounds, SymbolPath: core.SymbolPath, Map: maps.Map, InfoWindow: maps.InfoWindow, Polyline: maps.Polyline, Marker: marker.Marker };
+        resolve(G.lib);
+      } catch (e) { G.loading = null; reject(e); }
+    };
+    const s = document.createElement('script');
+    s.src = 'https://maps.googleapis.com/maps/api/js?key=' + encodeURIComponent(key) + '&callback=__rsMapsReady&loading=async';
+    s.async = true;
+    s.onerror = () => { G.loading = null; s.remove(); reject(new Error('load')); };
+    document.head.appendChild(s);
+  });
+  return G.loading;
+}
+
+const pinIcon = (state, been) => ({ path: G.lib.SymbolPath.CIRCLE, scale: 9, fillColor: PIN[state], fillOpacity: been ? 0.35 : 0.95, strokeColor: '#ffffff', strokeOpacity: been ? 0.6 : 1, strokeWeight: 2 });
 function popup(p, st, dest) {
   const been = S.visited[p.id];
   const go = dest ? `<a class="btn primary" href="${esc(addStop(p, dest))}">Add as stop</a>` : `<a class="btn primary" href="${esc(directionsTo(p))}">Go</a>`;
-  return `<h3>${esc(p.name)}</h3>
+  const el = document.createElement('div');
+  el.className = 'gm-popup';
+  el.innerHTML = `<h3>${esc(p.name)}</h3>
     <p class="where">${esc(p.address || p.city + ', KS')}</p>
     <p class="food">${esc(p.cuisine)}</p>
+    ${p.rating ? `<p class="rating"><b>★ ${p.rating.toFixed(1)}</b> <span>(${Number(p.rating_count || 0).toLocaleString()} Google reviews)</span></p>` : ''}
+    ${p.summary ? `<p class="about">${esc(p.summary)}</p>` : ''}
     <p class="status ${st.state}">${esc(st.text)}</p>
     <p class="why">${esc(why(p))}</p>
     <div class="actions">${go}${p.phone ? `<a class="btn" href="${esc(telHref(p.phone))}">Call ${esc(p.phone)}</a>` : ''}<a class="btn" href="${esc(p.maps_url)}">Maps</a>
     <button class="btn been-btn" data-been="${esc(p.id)}" aria-pressed="${been ? 'true' : 'false'}">${been ? '✓ Been there' : 'Been there'}</button></div>`;
+  return el;
 }
-function meDot(layer) {
-  if (!S.me) return;
-  L.circleMarker([S.me.lat, S.me.lng], { radius: 14, stroke: false, fillColor: '#1a73e8', fillOpacity: 0.18, interactive: false }).addTo(layer);
-  L.circleMarker([S.me.lat, S.me.lng], { radius: 7, color: '#ffffff', weight: 3, fillColor: '#1a73e8', fillOpacity: 1 }).bindTooltip('You').addTo(layer);
+function meMarker(map) {
+  if (!S.me) return null;
+  return new G.lib.Marker({ map, position: { lat: S.me.lat, lng: S.me.lng }, title: 'You', zIndex: 999, clickable: false,
+    icon: { path: G.lib.SymbolPath.CIRCLE, scale: 8, fillColor: '#1a73e8', fillOpacity: 1, strokeColor: '#ffffff', strokeWeight: 3 } });
+}
+const mapOptions = (gesture) => ({ center: { lat: 38.5, lng: -98.3 }, zoom: 6, mapTypeControl: false, streetViewControl: false, fullscreenControl: false, clickableIcons: false, gestureHandling: gesture });
+
+function showMapSetup(show, note) {
+  $('#map-setup').hidden = !show;
+  $('#map').hidden = show;
+  $('#map-bar').hidden = show;
+  if (note != null) $('#map-key-msg').textContent = note;
 }
 
-const M = { map: null, layer: null, placed: false };
-function renderMap() {
-  if (!window.L) { $('#map').innerHTML = '<p class="empty">The map couldn\'t load.</p>'; return; }
-  if (!M.map) {
-    M.map = L.map('map', { zoomSnap: 0.5 }).fitBounds(KANSAS);
-    tiles().addTo(M.map);
-    M.layer = L.layerGroup().addTo(M.map);
+const M = { map: null, info: null, markers: [], placed: false };
+async function renderMap() {
+  if (S.tab !== 'map') return;
+  if (G.failed) { showMapSetup(true, 'Google turned down this key. Check that the Maps JavaScript API is on and the key allows this website, then paste it again.'); return; }
+  if (!mapKey()) { showMapSetup(true); return; }
+  showMapSetup(false);
+  let lib;
+  try { lib = await loadGoogle(); } catch {
+    $('#map-msg').className = 'msg warn';
+    $('#map-msg').textContent = 'The map needs a connection. The lists still work offline.';
+    return;
   }
-  M.layer.clearLayers();
+  $('#map-msg').textContent = '';
+  if (!M.map) {
+    M.map = new lib.Map($('#map'), mapOptions('greedy'));
+    M.map.fitBounds(KANSAS, 0);
+    M.info = new lib.InfoWindow({ maxWidth: 320 });
+  }
+  M.markers.forEach((m) => m.setMap(null));
+  M.markers = [];
   const now = Date.now();
   for (const p of S.places) {
     if (!visible(p)) continue;
     const st = statusAt(p, now);
-    L.circleMarker([p.lat, p.lng], pinStyle(st.state, !!S.visited[p.id])).bindPopup(() => popup(p, st)).addTo(M.layer);
+    const m = new lib.Marker({ map: M.map, position: { lat: p.lat, lng: p.lng }, title: p.name, icon: pinIcon(st.state, !!S.visited[p.id]) });
+    m.addListener('click', () => { M.info.setContent(popup(p, st)); M.info.open({ map: M.map, anchor: m }); });
+    M.markers.push(m);
   }
-  meDot(M.layer);
-  setTimeout(() => {
-    M.map.invalidateSize();
-    if (!M.placed && S.me) { M.map.setView([S.me.lat, S.me.lng], 9); M.placed = true; }
-  }, 0);
+  const me = meMarker(M.map);
+  if (me) M.markers.push(me);
+  if (!M.placed && S.me) { M.map.setCenter({ lat: S.me.lat, lng: S.me.lng }); M.map.setZoom(9); M.placed = true; }
 }
 async function mapCenterMe() {
   const msg = $('#map-msg');
@@ -227,36 +274,47 @@ async function mapCenterMe() {
     return;
   }
   msg.textContent = '';
-  M.placed = true;
-  renderMap();
-  M.map.setView([S.me.lat, S.me.lng], 10);
+  M.placed = false;
+  await renderMap();
+  if (M.map) { M.map.setCenter({ lat: S.me.lat, lng: S.me.lng }); M.map.setZoom(10); M.placed = true; }
 }
 
-const T = { map: null, layer: null };
-function renderTripMap(rows) {
-  const el = $('#trip-map');
-  if (!window.L || !S.trip) { el.hidden = true; return; }
+const T = { map: null, info: null, shapes: [] };
+async function renderTripMap(rows) {
+  const el = $('#trip-map'), note = $('#trip-map-note');
+  if (!S.trip || !rows) { el.hidden = true; note.hidden = true; return; }
+  if (!mapKey() || G.failed) { el.hidden = true; note.hidden = false; return; }
+  note.hidden = true;
+  let lib;
+  try { lib = await loadGoogle(); } catch { el.hidden = true; return; }
   el.hidden = false;
   if (!T.map) {
-    T.map = L.map(el, { scrollWheelZoom: false, zoomSnap: 0.5 });
-    tiles().addTo(T.map);
-    T.layer = L.layerGroup().addTo(T.map);
+    T.map = new lib.Map(el, mapOptions('cooperative'));
+    T.info = new lib.InfoWindow({ maxWidth: 320 });
   }
-  T.layer.clearLayers();
+  T.shapes.forEach((s) => s.setMap(null));
+  T.shapes = [];
   const { dest, origin, line, depart } = S.trip;
-  const path = line || [[origin.lat, origin.lng], [dest.lat, dest.lng]];
-  L.polyline(path, { color: '#1b4d8f', weight: 5, opacity: 0.75, dashArray: line ? null : '8 10' }).addTo(T.layer);
-  L.circleMarker([dest.lat, dest.lng], { radius: 8, color: '#ffffff', weight: 3, fillColor: '#141a22', fillOpacity: 1 }).bindTooltip(dest.label).addTo(T.layer);
+  const path = (line || [[origin.lat, origin.lng], [dest.lat, dest.lng]]).map(([lat, lng]) => ({ lat, lng }));
+  T.shapes.push(new lib.Polyline({ map: T.map, path, strokeColor: '#1b4d8f', strokeOpacity: line ? 0.8 : 0.5, strokeWeight: 5 }));
+  T.shapes.push(new lib.Marker({ map: T.map, position: { lat: dest.lat, lng: dest.lng }, title: dest.label, zIndex: 998,
+    icon: { path: lib.SymbolPath.CIRCLE, scale: 8, fillColor: '#141a22', fillOpacity: 1, strokeColor: '#ffffff', strokeWeight: 3 } }));
   for (const r of rows) {
-    const st = statusAt(r.p, depart + r.to * 1000);
-    const txt = `Arrive ~${localTime(depart + r.to * 1000)} · ${st.state === 'closed' ? st.text.replace('Closed', 'Closed when you arrive') : st.text} · +${fmtMin(r.detour)}`;
-    L.circleMarker([r.p.lat, r.p.lng], pinStyle(st.state, !!S.visited[r.p.id])).bindPopup(() => popup(r.p, { state: st.state, text: txt }, dest)).addTo(T.layer);
+    const at = depart + r.to * 1000;
+    const st = statusAt(r.p, at);
+    const txt = `Arrive ~${localTime(at)} · ${st.state === 'closed' ? st.text.replace('Closed', 'Closed when you arrive') : st.text} · +${fmtMin(r.detour)}`;
+    const m = new lib.Marker({ map: T.map, position: { lat: r.p.lat, lng: r.p.lng }, title: r.p.name, icon: pinIcon(st.state, !!S.visited[r.p.id]) });
+    m.addListener('click', () => { T.info.setContent(popup(r.p, { state: st.state, text: txt }, dest)); T.info.open({ map: T.map, anchor: m }); });
+    T.shapes.push(m);
   }
-  meDot(T.layer);
-  setTimeout(() => {
-    T.map.invalidateSize();
-    if (!S.trip.fitted) { T.map.fitBounds(L.latLngBounds(path).pad(0.1)); S.trip.fitted = true; }
-  }, 0);
+  const me = meMarker(T.map);
+  if (me) T.shapes.push(me);
+  if (!S.trip.fitted) {
+    const b = new lib.LatLngBounds();
+    path.forEach((pt) => b.extend(pt));
+    T.map.fitBounds(b, 24);
+    S.trip.fitted = true;
+  }
 }
 
 /* ---------- Near me ---------- */
@@ -430,6 +488,19 @@ function wire() {
   }));
   $('#near-go').addEventListener('click', runNear);
   $('#map-me').addEventListener('click', mapCenterMe);
+  $('#map-setup').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const k = $('#map-key').value.trim().replace(/\s+/g, '');
+    if (!/^AIza[0-9A-Za-z_-]{30,}$/.test(k)) { $('#map-key-msg').textContent = 'That doesn\'t look like a Google key. They start with "AIza".'; return; }
+    store.set('gmapsKey', k);
+    if (G.failed || G.loading) { location.reload(); return; } // a rejected key needs a fresh page
+    renderMap();
+  });
+  $('#map-key-reset').addEventListener('click', () => {
+    store.set('gmapsKey', '');
+    S.tab = 'map'; store.set('tab', 'map');
+    location.reload();
+  });
   $('#near-more').addEventListener('click', () => { S.nearShown += NEAR_PAGE; renderNear(); });
   $('#trip-form').addEventListener('submit', (e) => {
     e.preventDefault();

@@ -8,7 +8,7 @@ A small phone web app for saved Kansas restaurants: what's near, what's on the w
 - `data/overrides.json`: hand-checked corrections applied after each Google refresh.
 - `tools/`: scripts that refresh `places.json` from Google Places (run from a Claude session with the API key saved as a network secret; the key is never stored here).
 
-Drive times come from the public OSRM server and destination search from Photon, both using OpenStreetMap data. "Been there" marks are stored only on the phone, with a backup/restore option at the bottom of the app.
+Maps use the Google Maps JavaScript API with a browser key restricted to this site. The key is pasted once into the app on the phone and stored only there, never in this repository. Drive times come from the public OSRM server and destination search from Photon, both using OpenStreetMap data. "Been there" marks are stored only on the phone, with a backup/restore option at the bottom of the app.
 
 ## Adding a place
 

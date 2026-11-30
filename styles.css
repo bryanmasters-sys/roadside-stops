@@ -102,16 +102,15 @@ details .note{color:var(--muted);margin:4px 0}
 .legend span{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
 .legend i{width:12px;height:12px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1px rgba(0,0,0,.25)}
 .legend i.faded{opacity:.35}
-.leaflet-container{font:14px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-.leaflet-popup-content-wrapper,.leaflet-popup-tip{background:var(--bg);color:var(--ink)}
-.leaflet-popup-content{margin:12px 14px;min-width:200px}
-.leaflet-popup-content h3{margin:0 0 2px;font:800 17px/1.2 Overpass,system-ui,sans-serif}
-.leaflet-popup-content p{margin:2px 0}
-.leaflet-popup-content .actions{margin-top:8px;gap:6px}
-.leaflet-popup-content .btn{min-height:38px;padding:0 12px;font-size:14px}
-.leaflet-container a.btn{color:var(--ink)}
-.leaflet-container a.btn.primary{color:#fff}
-.leaflet-container a.leaflet-popup-close-button{color:var(--muted)}
+.gm-popup{color-scheme:light;color:var(--ink);font:14px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;max-width:290px}
+.gm-popup h3{margin:0 0 2px;font:800 17px/1.2 Overpass,system-ui,sans-serif}
+.gm-popup p{margin:2px 0}
+.gm-popup .actions{margin-top:8px;gap:6px;display:flex;flex-wrap:wrap}
+.gm-popup .btn{min-height:38px;padding:0 12px;font-size:14px}
+.setup{padding:18px;border:1.5px solid var(--line);border-radius:12px;background:var(--chip)}
+.setup h2{margin:0 0 4px;font:800 19px/1.2 Overpass,system-ui,sans-serif}
+.setup p{margin:4px 0}
+.setup input{font-family:ui-monospace,Menlo,Consolas,monospace}
 
 .hide-been{display:flex;align-items:center;gap:8px;margin:18px 0 6px;color:var(--muted);font-size:14px;min-height:44px}
 .hide-been input{width:20px;height:20px}

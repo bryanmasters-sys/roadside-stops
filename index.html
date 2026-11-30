@@ -12,7 +12,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@600;800&display=swap">
-<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -64,12 +63,22 @@
     </div>
     <p id="trip-msg" class="msg"></p>
     <div id="trip-map" class="map trip" hidden></div>
+    <p id="trip-map-note" class="msg" hidden>To see this route on a map, add your Google Maps key on the Map tab.</p>
     <div id="trip-list" class="list"></div>
   </section>
 
   <section id="view-map" class="view" hidden>
+    <form id="map-setup" class="setup" hidden autocomplete="off">
+      <h2>One-time map setup</h2>
+      <p>Paste your Google Maps key below. It's saved only on this phone.</p>
+      <div class="field-row">
+        <input id="map-key" type="text" placeholder="AIza…" spellcheck="false" autocapitalize="off" aria-label="Google Maps key">
+        <button class="btn primary" type="submit">Save</button>
+      </div>
+      <p id="map-key-msg" class="msg"></p>
+    </form>
     <div id="map" class="map full"></div>
-    <div class="map-bar">
+    <div id="map-bar" class="map-bar">
       <p class="legend">
         <span><i style="background:var(--pin-open)"></i>Open now</span>
         <span><i style="background:var(--pin-soon)"></i>Closing soon</span>
@@ -98,12 +107,12 @@
   <p class="backup">
     <button id="backup-save" class="link">Save backup of "been there"</button>
     <label class="link">Restore backup<input id="backup-load" type="file" accept="application/json,.json" hidden></label>
+    <button id="map-key-reset" class="link">Change map key</button>
   </p>
   <p class="credit">Addresses, hours, ratings and descriptions from Google Maps.</p>
-  <p class="credit">Maps, drive times (OSRM) and place search (Photon) use data © OpenStreetMap contributors. Map display by Leaflet.</p>
+  <p class="credit">Maps by Google. Drive times (OSRM) and place search (Photon) use data © OpenStreetMap contributors.</p>
 </footer>
 
-<script src="vendor/leaflet/leaflet.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
