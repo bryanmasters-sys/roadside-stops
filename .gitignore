@@ -1,0 +1,3 @@
+# Raw Google Places responses stay out of the public repository.
+data/*_raw.json
+__pycache__/

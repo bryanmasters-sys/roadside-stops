@@ -1,0 +1,9157 @@
+{
+ "checked": "2026-11-30",
+ "places": [
+  {
+   "id": "KS-001",
+   "name": "Prairie Nut Hut",
+   "city": "Altoona",
+   "sources": [
+    {
+     "label": "Hidden Kansas small-town video",
+     "rank": 12
+    }
+   ],
+   "prior_hours_note": "Hours conflict across directories. Call ahead.",
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "1306 Quincy St., Altoona, KS 66710",
+   "phone": "620-568-2900",
+   "alt_phone": null,
+   "cuisine": "American pub food",
+   "lat": 37.5303767,
+   "lng": -95.65943759999999,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=5748524336276955435&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJIS3ndzxKuIcRK-F5Rm3cxk8",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 0,
+      "hour": 14,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 1,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 9,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 17,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 21,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: 11:00 AM – 8:00 PM",
+    "Tuesday: 11:00 AM – 8:00 PM",
+    "Wednesday: 11:00 AM – 8:00 PM",
+    "Thursday: 9:00 AM – 5:00 PM",
+    "Friday: 11:00 AM – 9:00 PM",
+    "Saturday: 11:00 AM – 9:00 PM",
+    "Sunday: 11:00 AM – 2:00 PM"
+   ],
+   "website": null
+  },
+  {
+   "id": "KS-002",
+   "name": "Big-N-Smalls",
+   "city": "Arkansas City",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 41
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "722 N Summit St, Arkansas City, KS 67005",
+   "phone": "620-307-2800",
+   "alt_phone": null,
+   "cuisine": "Barbecue Restaurant",
+   "lat": 37.0704081,
+   "lng": -97.0387751,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=2674521057749600747&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJVcMkFPCBsIcR64l3V7vOHSU",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 2,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 18,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 18,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 18,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 19,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: Closed",
+    "Tuesday: 11:00 AM – 6:00 PM",
+    "Wednesday: 11:00 AM – 6:00 PM",
+    "Thursday: 11:00 AM – 6:00 PM",
+    "Friday: 11:00 AM – 7:00 PM",
+    "Saturday: 11:00 AM – 7:00 PM",
+    "Sunday: Closed"
+   ],
+   "website": "https://www.bignsmallsbbq.com/"
+  },
+  {
+   "id": "KS-003",
+   "name": "Burger Junkie",
+   "city": "Arkansas City",
+   "sources": [
+    {
+     "label": "Hidden Kansas burger video",
+     "rank": 12
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "611 W. Madison Ave., Arkansas City, KS 67005",
+   "phone": "620-442-6666",
+   "alt_phone": null,
+   "cuisine": "Burgers, American",
+   "lat": 37.056191999999996,
+   "lng": -97.045664,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=14508394717677268441&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJ653-CrKBsIcR2a1OgCAsWMk",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 8,
+      "minute": 0
+     },
+     "close": {
+      "day": 0,
+      "hour": 15,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 1,
+      "hour": 10,
+      "minute": 30
+     },
+     "close": {
+      "day": 1,
+      "hour": 15,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 10,
+      "minute": 30
+     },
+     "close": {
+      "day": 3,
+      "hour": 15,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 10,
+      "minute": 30
+     },
+     "close": {
+      "day": 4,
+      "hour": 15,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 19,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: 10:30 AM – 3:00 PM",
+    "Tuesday: Closed",
+    "Wednesday: 10:30 AM – 3:00 PM",
+    "Thursday: 10:30 AM – 3:00 PM",
+    "Friday: 7:00 AM – 7:00 PM",
+    "Saturday: 7:00 AM – 7:00 PM",
+    "Sunday: 8:00 AM – 3:00 PM"
+   ],
+   "website": "https://www.facebook.com/getyourfixon166/"
+  },
+  {
+   "id": "KS-004",
+   "name": "Renaissance Cafe",
+   "city": "Assaria",
+   "sources": [
+    {
+     "label": "Hidden Kansas small-town video",
+     "rank": 5
+    }
+   ],
+   "prior_hours_note": "Official listing: Thursday-Saturday 5-9 pm. Reservations recommended.",
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "210 N. Center Ave., Assaria, KS 67416",
+   "phone": "785-667-5535",
+   "alt_phone": null,
+   "cuisine": "Northern Italian",
+   "lat": 38.6810617,
+   "lng": -97.6048532,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=12112082764464615379&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJUWGdSdy5vIcR028LChrDFqg",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 4,
+      "hour": 17,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 17,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 17,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 21,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: Closed",
+    "Tuesday: Closed",
+    "Wednesday: Closed",
+    "Thursday: 5:00 – 9:00 PM",
+    "Friday: 5:00 – 9:00 PM",
+    "Saturday: 5:00 – 9:00 PM",
+    "Sunday: Closed"
+   ],
+   "website": "https://www.renaissancecafeassaria.com/"
+  },
+  {
+   "id": "KS-005",
+   "name": "Legends",
+   "city": "Atwood",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 42
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "202 S 4th St, Atwood, KS 67730",
+   "phone": "785-626-8157",
+   "alt_phone": null,
+   "cuisine": "Bar & Grill",
+   "lat": 39.8063262,
+   "lng": -101.042403,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=1960388241364267848&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJGRHUBLwVdYcRSLNeDLiyNBs",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 2,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 14,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 17,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 0,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 14,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 17,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 23,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 14,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 17,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 23,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 14,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 17,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 2,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 14,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 17,
+      "minute": 0
+     },
+     "close": {
+      "day": 0,
+      "hour": 2,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: Closed",
+    "Tuesday: 11:00 AM – 2:00 PM, 5:00 PM – 12:00 AM",
+    "Wednesday: 11:00 AM – 2:00 PM, 5:00 – 11:00 PM",
+    "Thursday: 11:00 AM – 2:00 PM, 5:00 – 11:00 PM",
+    "Friday: 11:00 AM – 2:00 PM, 5:00 PM – 2:00 AM",
+    "Saturday: 11:00 AM – 2:00 PM, 5:00 PM – 2:00 AM",
+    "Sunday: Closed"
+   ],
+   "website": "http://www.facebook.com/atwoodlegends"
+  },
+  {
+   "id": "KS-006",
+   "name": "Baxter Quick Shop Fresh Burgers",
+   "city": "Baxter Springs",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 30
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "likely",
+   "match_note": null,
+   "address": null,
+   "phone": null,
+   "alt_phone": null,
+   "cuisine": "Convenience Store",
+   "lat": 37.026218199999995,
+   "lng": -94.7353419,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=5748376620567671800&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJJ1oLMqkSyIcR-LMYiBRWxk8",
+   "google_name": "Baxter Quick Shop",
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 0,
+      "hour": 22,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 1,
+      "hour": 6,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 22,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 6,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 22,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 6,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 22,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 6,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 22,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 6,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 23,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 6,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 23,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: 6:00 AM – 10:00 PM",
+    "Tuesday: 6:00 AM – 10:00 PM",
+    "Wednesday: 6:00 AM – 10:00 PM",
+    "Thursday: 6:00 AM – 10:00 PM",
+    "Friday: 6:00 AM – 11:00 PM",
+    "Saturday: 6:00 AM – 11:00 PM",
+    "Sunday: 7:00 AM – 10:00 PM"
+   ],
+   "website": null
+  },
+  {
+   "id": "KS-007",
+   "name": "Big Ed's Steakhouse",
+   "city": "Bird City",
+   "sources": [
+    {
+     "label": "Hidden Kansas small-town video",
+     "rank": 1
+    }
+   ],
+   "prior_hours_note": "City listing: Tuesday-Thursday 5-10 pm, Friday-Saturday 5-11 pm. Other directories show 10 pm closing.",
+   "notes": "Unrelated to Big Ed's in Thayer. City directory gives 104 W. Bressler, some other listings give 106. The video's national number-one claim refers to a 2023 TravelAwaits reader poll.",
+   "checked": "2026-11-30",
+   "match": "likely",
+   "match_note": null,
+   "address": "104 W. Bressler, Bird City, KS 67731",
+   "phone": "785-734-2475",
+   "alt_phone": null,
+   "cuisine": "Steakhouse",
+   "lat": 39.749770399999996,
+   "lng": -101.5332395,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=7296525760322292923&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJGbW8EQzodIcRu0x_NoV3QmU",
+   "google_name": "Big Ed's",
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 2,
+      "hour": 17,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 22,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 17,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 22,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 17,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 22,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 17,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 22,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 17,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 22,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: Closed",
+    "Tuesday: 5:00 – 10:00 PM",
+    "Wednesday: 5:00 – 10:00 PM",
+    "Thursday: 5:00 – 10:00 PM",
+    "Friday: 5:00 – 10:00 PM",
+    "Saturday: 5:00 – 10:00 PM",
+    "Sunday: Closed"
+   ],
+   "website": null
+  },
+  {
+   "id": "KS-008",
+   "name": "Spanky's Chicken Shak",
+   "city": "Bronson",
+   "sources": [
+    {
+     "label": "Hidden Kansas fried chicken video",
+     "rank": 8
+    }
+   ],
+   "prior_hours_note": "Directory lists Friday-Saturday 4-8 pm and Sunday 11 am-4 pm. Closed Monday-Thursday.",
+   "notes": "Also listed as Chicken Shack Restaurant or Chicken Shak.",
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "704 Clay St., Bronson, KS 66716",
+   "phone": "620-228-5228",
+   "alt_phone": null,
+   "cuisine": "Fried chicken, country cooking",
+   "lat": 37.896767499999996,
+   "lng": -95.0724268,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=15846350568979439141&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJRdleZTuAuIcRJR5UiuKL6ds",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 0,
+      "hour": 16,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 16,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 16,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 20,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: Closed",
+    "Tuesday: Closed",
+    "Wednesday: Closed",
+    "Thursday: Closed",
+    "Friday: 4:00 – 8:00 PM",
+    "Saturday: 4:00 – 8:00 PM",
+    "Sunday: 11:00 AM – 4:00 PM"
+   ],
+   "website": null
+  },
+  {
+   "id": "KS-009",
+   "name": "Hamilton Burger Bliss",
+   "city": "Chanute",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 5
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "111 W Cherry St, Chanute, KS 66720",
+   "phone": "620-305-1863",
+   "alt_phone": null,
+   "cuisine": "Hamburger Restaurant",
+   "lat": 37.6878531,
+   "lng": -95.45493069999999,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=8880133037600075035&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJ3XxtMC1duIcRG-1c4PKRPHs",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 2,
+      "hour": 6,
+      "minute": 30
+     },
+     "close": {
+      "day": 2,
+      "hour": 14,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 6,
+      "minute": 30
+     },
+     "close": {
+      "day": 3,
+      "hour": 14,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 6,
+      "minute": 30
+     },
+     "close": {
+      "day": 4,
+      "hour": 14,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 6,
+      "minute": 30
+     },
+     "close": {
+      "day": 5,
+      "hour": 14,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 6,
+      "minute": 30
+     },
+     "close": {
+      "day": 6,
+      "hour": 14,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: Closed",
+    "Tuesday: 6:30 AM – 2:00 PM",
+    "Wednesday: 6:30 AM – 2:00 PM",
+    "Thursday: 6:30 AM – 2:00 PM",
+    "Friday: 6:30 AM – 2:00 PM",
+    "Saturday: 6:30 AM – 2:00 PM",
+    "Sunday: Closed"
+   ],
+   "website": null
+  },
+  {
+   "id": "KS-010",
+   "name": "J&B Meat Market",
+   "city": "Colby",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 37
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "1615 W 4th St, Colby, KS 67701",
+   "phone": "785-460-0414",
+   "alt_phone": null,
+   "cuisine": "Butcher Shop",
+   "lat": 39.397004300000006,
+   "lng": -101.0623145,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=3165061627479595108&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJh_E4elvJCocRZBgk7seO7Cs",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 2,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 21,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: Closed",
+    "Tuesday: 10:00 AM – 9:00 PM",
+    "Wednesday: 10:00 AM – 9:00 PM",
+    "Thursday: 10:00 AM – 9:00 PM",
+    "Friday: 10:00 AM – 9:00 PM",
+    "Saturday: 10:00 AM – 9:00 PM",
+    "Sunday: Closed"
+   ],
+   "website": null
+  },
+  {
+   "id": "KS-011",
+   "name": "Grand Central Hotel & Grill",
+   "city": "Cottonwood Falls",
+   "sources": [
+    {
+     "label": "Hidden Kansas small-town video",
+     "rank": 4
+    }
+   ],
+   "prior_hours_note": "Official listing: Monday-Saturday lunch 11 am-2:30 pm and dinner 5-8 pm. Closed Sunday. Reservations recommended.",
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "215 Broadway, Cottonwood Falls, KS 66845",
+   "phone": "620-273-6763",
+   "alt_phone": null,
+   "cuisine": "Steakhouse, American",
+   "lat": 38.3726661,
+   "lng": -96.5419436,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=4341654236119166116&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJrY-AbzH6u4cRpOxzUYanQDw",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 1,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 20,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: 11:00 AM – 8:00 PM",
+    "Tuesday: 11:00 AM – 8:00 PM",
+    "Wednesday: 11:00 AM – 8:00 PM",
+    "Thursday: 11:00 AM – 8:00 PM",
+    "Friday: 11:00 AM – 8:00 PM",
+    "Saturday: 11:00 AM – 8:00 PM",
+    "Sunday: Closed"
+   ],
+   "website": "http://www.grandcentralhotel.com/"
+  },
+  {
+   "id": "KS-012",
+   "name": "Hays House",
+   "city": "Council Grove",
+   "sources": [
+    {
+     "label": "Hidden Kansas small-town video",
+     "rank": 2
+    }
+   ],
+   "prior_hours_note": "Official listing: Tuesday-Thursday 11 am-8 pm, Friday-Saturday 11 am-9 pm, Sunday 11 am-3 pm. Closed Monday.",
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "likely",
+   "match_note": null,
+   "address": "112 W. Main St., Council Grove, KS 66846",
+   "phone": "620-767-5911",
+   "alt_phone": null,
+   "cuisine": "American, country cooking",
+   "lat": 38.661467099999996,
+   "lng": -96.4898537,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=3516367089158271986&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJf33_2aEcvIcR8jMnsTylzDA",
+   "google_name": "Hays House 1857 Restaurant & Tavern",
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 0,
+      "hour": 15,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 21,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: Closed",
+    "Tuesday: 11:00 AM – 8:00 PM",
+    "Wednesday: 11:00 AM – 8:00 PM",
+    "Thursday: 11:00 AM – 8:00 PM",
+    "Friday: 11:00 AM – 9:00 PM",
+    "Saturday: 11:00 AM – 9:00 PM",
+    "Sunday: 11:00 AM – 3:00 PM"
+   ],
+   "website": "http://www.hayshouse.com/"
+  },
+  {
+   "id": "KS-013",
+   "name": "Nanny's Dearing Drive-In",
+   "city": "Dearing",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 31
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "213 Independence Ave, Dearing, KS 67340",
+   "phone": "620-948-3802",
+   "alt_phone": null,
+   "cuisine": "American Restaurant",
+   "lat": 37.056578,
+   "lng": -95.71030619999999,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=15148361152042947483&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJVRsSChWCt4cRm9PYVDXKOdI",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 1,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 14,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: 11:00 AM – 7:00 PM",
+    "Tuesday: 11:00 AM – 7:00 PM",
+    "Wednesday: 11:00 AM – 7:00 PM",
+    "Thursday: 11:00 AM – 7:00 PM",
+    "Friday: 11:00 AM – 7:00 PM",
+    "Saturday: 11:00 AM – 2:00 PM",
+    "Sunday: Closed"
+   ],
+   "website": "https://komaps.top/business/dearing-drive-in-dd1ywz"
+  },
+  {
+   "id": "KS-014",
+   "name": "Frigid Creme",
+   "city": "Dighton",
+   "sources": [
+    {
+     "label": "Hidden Kansas burger video",
+     "rank": 10
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "433 E. Long St., Dighton, KS 67839",
+   "phone": "620-397-5512",
+   "alt_phone": null,
+   "cuisine": "Burgers, ice cream",
+   "lat": 38.4821606,
+   "lng": -100.46192459999999,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=13993199260794610243&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJ4ynlq-CioIcRQ-LrqpbUMcI",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 0,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 21,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: Closed",
+    "Tuesday: 11:00 AM – 9:00 PM",
+    "Wednesday: 11:00 AM – 9:00 PM",
+    "Thursday: 11:00 AM – 9:00 PM",
+    "Friday: 11:00 AM – 9:00 PM",
+    "Saturday: 11:00 AM – 9:00 PM",
+    "Sunday: 11:00 AM – 9:00 PM"
+   ],
+   "website": "https://m.facebook.com/frigidcremedighton/"
+  },
+  {
+   "id": "KS-015",
+   "name": "Betty's",
+   "city": "Douglass",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 10
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "833 E 1st St, Douglass, KS 67039",
+   "phone": "316-389-4377",
+   "alt_phone": null,
+   "cuisine": "Hamburger Restaurant",
+   "lat": 37.519363299999995,
+   "lng": -97.0066058,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=7016724038055091802&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJ_w-UKP5buocRWt43H1ZpYGE",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 1,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 19,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: 11:00 AM – 7:00 PM",
+    "Tuesday: 11:00 AM – 7:00 PM",
+    "Wednesday: 11:00 AM – 7:00 PM",
+    "Thursday: 11:00 AM – 7:00 PM",
+    "Friday: 11:00 AM – 7:00 PM",
+    "Saturday: 11:00 AM – 7:00 PM",
+    "Sunday: Closed"
+   ],
+   "website": null
+  },
+  {
+   "id": "KS-016",
+   "name": "2nd Ave. Diner",
+   "city": "El Dorado",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 25
+    }
+   ],
+   "prior_hours_note": "Facebook lists Monday–Saturday 11 am–7 pm. Google Search shows Monday–Friday only, so Saturday is uncertain.",
+   "notes": "Opened early November 2026 in the former BurgerCo space.",
+   "checked": "2026-11-30",
+   "match": "manual",
+   "match_note": null,
+   "address": "117 W. 2nd Ave., El Dorado, KS 67042",
+   "phone": "316-452-5600",
+   "alt_phone": null,
+   "cuisine": "Burgers, steaks",
+   "lat": 37.8197141,
+   "lng": -96.8505636,
+   "location_precision": "google pin",
+   "maps_url": "https://www.google.com/maps/search/?api=1&query=2nd+Ave.+Diner%2C+117+W+2nd+Ave%2C+El+Dorado%2C+KS+67042",
+   "google_place_id": null,
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 1,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 19,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: 11:00 AM – 7:00 PM",
+    "Tuesday: 11:00 AM – 7:00 PM",
+    "Wednesday: 11:00 AM – 7:00 PM",
+    "Thursday: 11:00 AM – 7:00 PM",
+    "Friday: 11:00 AM – 7:00 PM",
+    "Saturday: 11:00 AM – 7:00 PM",
+    "Sunday: Closed"
+   ],
+   "website": null
+  },
+  {
+   "id": "KS-017",
+   "name": "Jay's Carryout",
+   "city": "Emporia",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 27
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "27 Commercial St, Emporia, KS 66801",
+   "phone": "620-342-5780",
+   "alt_phone": null,
+   "cuisine": "American Restaurant",
+   "lat": 38.398775199999996,
+   "lng": -96.18046969999999,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=2299960783293706422&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJHftryptOuYcRtvCMjSUa6x8",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 1,
+      "hour": 10,
+      "minute": 30
+     },
+     "close": {
+      "day": 1,
+      "hour": 18,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 10,
+      "minute": 30
+     },
+     "close": {
+      "day": 2,
+      "hour": 18,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 10,
+      "minute": 30
+     },
+     "close": {
+      "day": 3,
+      "hour": 18,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 10,
+      "minute": 30
+     },
+     "close": {
+      "day": 4,
+      "hour": 18,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 10,
+      "minute": 30
+     },
+     "close": {
+      "day": 5,
+      "hour": 18,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 10,
+      "minute": 30
+     },
+     "close": {
+      "day": 6,
+      "hour": 14,
+      "minute": 30
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: 10:30 AM – 6:00 PM",
+    "Tuesday: 10:30 AM – 6:00 PM",
+    "Wednesday: 10:30 AM – 6:00 PM",
+    "Thursday: 10:30 AM – 6:00 PM",
+    "Friday: 10:30 AM – 6:00 PM",
+    "Saturday: 10:30 AM – 2:30 PM",
+    "Sunday: Closed"
+   ],
+   "website": null
+  },
+  {
+   "id": "KS-018",
+   "name": "LoMar Drive-In",
+   "city": "Eureka",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 34
+    },
+    {
+     "label": "Hidden Kansas burger video",
+     "rank": 7
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "916 E. River St., Eureka, KS 67045",
+   "phone": "620-583-7810",
+   "alt_phone": null,
+   "cuisine": "Burgers, ice cream",
+   "lat": 37.8181516,
+   "lng": -96.28218269999999,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=1621263744173721952&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJCfMX4IZ4uYcRYMmxFsnifxY",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 1,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 20,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: 11:00 AM – 7:00 PM",
+    "Tuesday: 11:00 AM – 7:00 PM",
+    "Wednesday: Closed",
+    "Thursday: 11:00 AM – 8:00 PM",
+    "Friday: 11:00 AM – 8:00 PM",
+    "Saturday: 11:00 AM – 8:00 PM",
+    "Sunday: Closed"
+   ],
+   "website": "http://www.lomardrivein.com/"
+  },
+  {
+   "id": "KS-019",
+   "name": "Aunt Toadie's",
+   "city": "Fort Scott",
+   "sources": [
+    {
+     "label": "Hidden Kansas fried chicken video",
+     "rank": 9
+    }
+   ],
+   "prior_hours_note": "Video says closed Sunday-Monday. Not independently confirmed in this export.",
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "1411 E. Wall St., Fort Scott, KS 66701",
+   "phone": "620-223-5007",
+   "alt_phone": null,
+   "cuisine": "American, fried chicken",
+   "lat": 37.8421735,
+   "lng": -94.68890270000001,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=11515636093819803301&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJaYbTJquhx4cRpdbLzgPCz58",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 2,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 8,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 20,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: Closed",
+    "Tuesday: 11:00 AM – 8:00 PM",
+    "Wednesday: 11:00 AM – 8:00 PM",
+    "Thursday: 11:00 AM – 8:00 PM",
+    "Friday: 11:00 AM – 8:00 PM",
+    "Saturday: 8:00 AM – 8:00 PM",
+    "Sunday: Closed"
+   ],
+   "website": null
+  },
+  {
+   "id": "KS-020",
+   "name": "Nu Grille",
+   "city": "Fort Scott",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 33
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "24 N National Ave, Fort Scott, KS 66701",
+   "phone": "620-223-9949",
+   "alt_phone": null,
+   "cuisine": "American Restaurant",
+   "lat": 37.8427734,
+   "lng": -94.7075052,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=15535351879643544530&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJT4dnq8qhx4cR0rvZhjmomNc",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 0,
+      "hour": 14,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 1,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 20,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: 7:00 AM – 8:00 PM",
+    "Tuesday: 7:00 AM – 8:00 PM",
+    "Wednesday: 7:00 AM – 8:00 PM",
+    "Thursday: 7:00 AM – 8:00 PM",
+    "Friday: 7:00 AM – 8:00 PM",
+    "Saturday: 7:00 AM – 8:00 PM",
+    "Sunday: 7:00 AM – 2:00 PM"
+   ],
+   "website": "http://www.nugrille.biz/"
+  },
+  {
+   "id": "KS-021",
+   "name": "Barto's Idle Hour",
+   "city": "Frontenac",
+   "sources": [
+    {
+     "label": "Hidden Kansas fried chicken video",
+     "rank": 7
+    }
+   ],
+   "prior_hours_note": "Video says Tuesday-Saturday 4-9 pm, closed Sunday-Monday.",
+   "notes": "Official site also lists 620-232-9834 as another number.",
+   "checked": "2026-11-30",
+   "match": "likely",
+   "match_note": null,
+   "address": "201 Santa Fe St., Frontenac, KS 66763",
+   "phone": "620-232-9813",
+   "alt_phone": "620-232-9834",
+   "cuisine": "Fried chicken, American",
+   "lat": 37.4527572,
+   "lng": -94.6841555,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=2654395154145295115&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJFQVdDtPDx4cRCztZQFRO1iQ",
+   "google_name": "Barto's Idle Hour Steakhouse & Lounge",
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 2,
+      "hour": 16,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 16,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 16,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 16,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 22,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 16,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 22,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: Closed",
+    "Tuesday: 4:00 – 9:00 PM",
+    "Wednesday: 4:00 – 9:00 PM",
+    "Thursday: 4:00 – 9:00 PM",
+    "Friday: 4:00 – 10:00 PM",
+    "Saturday: 4:00 – 10:00 PM",
+    "Sunday: Closed"
+   ],
+   "website": "http://www.bartosidlehour.com/"
+  },
+  {
+   "id": "KS-022",
+   "name": "Shooters Neighborhood Grill & Bar",
+   "city": "Frontenac",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 47
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "311 E McKay St, Frontenac, KS 66763",
+   "phone": "620-308-5983",
+   "alt_phone": null,
+   "cuisine": "Bar & Grill",
+   "lat": 37.455180999999996,
+   "lng": -94.6884324,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=4332761609089498&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJjw-8rQ3Dx4cR2jGbrJ9kDwA",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 1,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 2,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 2,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 2,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 2,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 2,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 0,
+      "hour": 2,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: 7:00 AM – 2:00 AM",
+    "Tuesday: 7:00 AM – 2:00 AM",
+    "Wednesday: 7:00 AM – 2:00 AM",
+    "Thursday: 7:00 AM – 2:00 AM",
+    "Friday: 7:00 AM – 2:00 AM",
+    "Saturday: 11:00 AM – 2:00 AM",
+    "Sunday: Closed"
+   ],
+   "website": "https://www.facebook.com/ShootersNeighborhoodGrillandBar/"
+  },
+  {
+   "id": "KS-023",
+   "name": "Cars on the Route",
+   "city": "Galena",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 54
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "119 N Main St, Galena, KS 66739",
+   "phone": "620-210-7616",
+   "alt_phone": null,
+   "cuisine": "Tourist Attraction",
+   "lat": 37.0803623,
+   "lng": -94.6388673,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=11369733049986921647&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJ2Yxk23hxyIcRrzR9M_hnyZ0",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 0,
+      "hour": 16,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 16,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 16,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 16,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: Closed",
+    "Tuesday: Closed",
+    "Wednesday: Closed",
+    "Thursday: 11:00 AM – 4:00 PM",
+    "Friday: 11:00 AM – 4:00 PM",
+    "Saturday: 11:00 AM – 4:00 PM",
+    "Sunday: 11:00 AM – 4:00 PM"
+   ],
+   "website": "http://www.carsontheroute.com/"
+  },
+  {
+   "id": "KS-024",
+   "name": "Dutch Country Cafe",
+   "city": "Garnett",
+   "sources": [
+    {
+     "label": "Hidden Kansas fried chicken video",
+     "rank": 12
+    }
+   ],
+   "prior_hours_note": "Video says 6 am-2:30 pm, closed Sunday. Not independently confirmed in this export.",
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "309 N. Maple St., Garnett, KS 66032",
+   "phone": "785-448-5711",
+   "alt_phone": null,
+   "cuisine": "Pennsylvania Dutch, homestyle, bakery",
+   "lat": 38.2864875,
+   "lng": -95.2496032,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=16040681148898824141&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJJUXT_su7uIcRzU9ri4Tym94",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 1,
+      "hour": 6,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 14,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 6,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 14,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 6,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 14,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 6,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 14,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 6,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 14,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 6,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 14,
+      "minute": 30
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: 6:00 AM – 2:30 PM",
+    "Tuesday: 6:00 AM – 2:30 PM",
+    "Wednesday: 6:00 AM – 2:30 PM",
+    "Thursday: 6:00 AM – 2:30 PM",
+    "Friday: 6:00 AM – 2:30 PM",
+    "Saturday: 6:00 AM – 2:30 PM",
+    "Sunday: Closed"
+   ],
+   "website": "http://www.dutchcountrycafe.com/"
+  },
+  {
+   "id": "KS-025",
+   "name": "Chicken Annie's of Girard",
+   "city": "Girard",
+   "sources": [
+    {
+     "label": "Hidden Kansas fried chicken video",
+     "rank": 6
+    }
+   ],
+   "prior_hours_note": "Official site lists Wednesday-Thursday 4-8:30 pm, Friday-Saturday 4-9 pm, Sunday 11 am-8 pm.",
+   "notes": "A separate restaurant from Chicken Annie's Original and Pichler's Chicken Annie's.",
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "498 E. K-47 Highway, Girard, KS 66743",
+   "phone": "620-724-4090",
+   "alt_phone": null,
+   "cuisine": "Fried chicken, German-style sides",
+   "lat": 37.514187,
+   "lng": -94.760671,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=8098406809863835445&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJy0m5nuHsx4cRNc-JHBZSY3A",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 0,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 16,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 20,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 16,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 20,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 16,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 16,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 21,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: Closed",
+    "Tuesday: Closed",
+    "Wednesday: 4:00 – 8:30 PM",
+    "Thursday: 4:00 – 8:30 PM",
+    "Friday: 4:00 – 9:00 PM",
+    "Saturday: 4:00 – 9:00 PM",
+    "Sunday: 11:00 AM – 8:00 PM"
+   ],
+   "website": "http://www.chickenanniesgirard.com/"
+  },
+  {
+   "id": "KS-026",
+   "name": "Crazy R Bar & Grill",
+   "city": "Goodland",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 53
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "1618 Main St, Goodland, KS 67735",
+   "phone": "785-890-3430",
+   "alt_phone": null,
+   "cuisine": "Bar & Grill",
+   "lat": 39.3420829,
+   "lng": -101.7119903,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=708847820953114841&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJcXN9WnlKC4cR2Vi4Z1ZV1gk",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Denver",
+   "hours": [
+    {
+     "open": {
+      "day": 1,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 20,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: 11:00 AM – 8:00 PM",
+    "Tuesday: 11:00 AM – 8:00 PM",
+    "Wednesday: 11:00 AM – 8:00 PM",
+    "Thursday: 11:00 AM – 8:00 PM",
+    "Friday: 11:00 AM – 8:00 PM",
+    "Saturday: 11:00 AM – 8:00 PM",
+    "Sunday: Closed"
+   ],
+   "website": "https://www.facebook.com/CrazyRsBarAndGrill"
+  },
+  {
+   "id": "KS-027",
+   "name": "Lumpy's Home Field Bar & Grill",
+   "city": "Great Bend",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 24
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "2017 Forest Ave, Great Bend, KS 67530",
+   "phone": "620-793-6420",
+   "alt_phone": null,
+   "cuisine": "Bar",
+   "lat": 38.3653718,
+   "lng": -98.76607489999999,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=5467194050677744371&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJRVKHlzSKo4cR86LGzAVg30s",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 1,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 22,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 22,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 22,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 22,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 22,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 21,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: 11:00 AM – 10:00 PM",
+    "Tuesday: 11:00 AM – 10:00 PM",
+    "Wednesday: 11:00 AM – 10:00 PM",
+    "Thursday: 11:00 AM – 10:00 PM",
+    "Friday: 11:00 AM – 10:00 PM",
+    "Saturday: 11:00 AM – 9:00 PM",
+    "Sunday: Closed"
+   ],
+   "website": null
+  },
+  {
+   "id": "KS-028",
+   "name": "Mr. Burger",
+   "city": "Great Bend",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 13
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "1100 10th St, Great Bend, KS 67530",
+   "phone": "620-793-3635",
+   "alt_phone": null,
+   "cuisine": "Hamburger Restaurant",
+   "lat": 38.3617876,
+   "lng": -98.75193999999999,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=4742137820547654709&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJcdxl3-93pIcRNSSwDTl1z0E",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 1,
+      "hour": 10,
+      "minute": 30
+     },
+     "close": {
+      "day": 1,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 10,
+      "minute": 30
+     },
+     "close": {
+      "day": 2,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 10,
+      "minute": 30
+     },
+     "close": {
+      "day": 3,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 10,
+      "minute": 30
+     },
+     "close": {
+      "day": 4,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 10,
+      "minute": 30
+     },
+     "close": {
+      "day": 5,
+      "hour": 20,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: 10:30 AM – 8:00 PM",
+    "Tuesday: 10:30 AM – 8:00 PM",
+    "Wednesday: 10:30 AM – 8:00 PM",
+    "Thursday: 10:30 AM – 8:00 PM",
+    "Friday: 10:30 AM – 8:00 PM",
+    "Saturday: Closed",
+    "Sunday: Closed"
+   ],
+   "website": null
+  },
+  {
+   "id": "KS-029",
+   "name": "JD's Country Style Chicken",
+   "city": "Hays",
+   "sources": [
+    {
+     "label": "Hidden Kansas fried chicken video",
+     "rank": 11
+    }
+   ],
+   "prior_hours_note": "Directory lists Monday-Saturday 11 am-8 pm, closed Sunday.",
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "740 E. 8th St., Hays, KS 67601",
+   "phone": "785-625-3013",
+   "alt_phone": null,
+   "cuisine": "Fried chicken, American comfort food",
+   "lat": 38.8652778,
+   "lng": -99.3194444,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=6267878576762845653&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJe8bGln95oYcR1fk6X1v6-1Y",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 1,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 20,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: 11:00 AM – 8:00 PM",
+    "Tuesday: 11:00 AM – 8:00 PM",
+    "Wednesday: 11:00 AM – 8:00 PM",
+    "Thursday: 11:00 AM – 8:00 PM",
+    "Friday: 11:00 AM – 8:00 PM",
+    "Saturday: 11:00 AM – 8:00 PM",
+    "Sunday: Closed"
+   ],
+   "website": "https://jdschicken.net/"
+  },
+  {
+   "id": "KS-030",
+   "name": "Thirsty's Brew Pub & Grill",
+   "city": "Hays",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 35
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "2704 Vine St # B, Hays, KS 67601",
+   "phone": "785-628-8284",
+   "alt_phone": null,
+   "cuisine": "Restaurant",
+   "lat": 38.8869049,
+   "lng": -99.3163955,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=15198856142125233596&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJt2DWq3R5oYcRvHWjXyIv7dI",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 0,
+      "hour": 22,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 1,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 22,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 22,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 22,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 22,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 22,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 22,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: 11:00 AM – 10:00 PM",
+    "Tuesday: 11:00 AM – 10:00 PM",
+    "Wednesday: 11:00 AM – 10:00 PM",
+    "Thursday: 11:00 AM – 10:00 PM",
+    "Friday: 11:00 AM – 10:00 PM",
+    "Saturday: 11:00 AM – 10:00 PM",
+    "Sunday: 11:00 AM – 10:00 PM"
+   ],
+   "website": "https://www.thirstysgrillandpub.com/"
+  },
+  {
+   "id": "KS-031",
+   "name": "Bionic Burger",
+   "city": "Haysville",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 22
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "243 S Seneca St, Haysville, KS 67060",
+   "phone": "316-927-3727",
+   "alt_phone": null,
+   "cuisine": "Restaurant",
+   "lat": 37.567318799999995,
+   "lng": -97.3527678,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=13026167932330105332&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJlzo2w7LouocR9NkeB7g-xrQ",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 10,
+      "minute": 30
+     },
+     "close": {
+      "day": 0,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 1,
+      "hour": 10,
+      "minute": 30
+     },
+     "close": {
+      "day": 1,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 10,
+      "minute": 30
+     },
+     "close": {
+      "day": 2,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 10,
+      "minute": 30
+     },
+     "close": {
+      "day": 3,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 10,
+      "minute": 30
+     },
+     "close": {
+      "day": 4,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 10,
+      "minute": 30
+     },
+     "close": {
+      "day": 5,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 10,
+      "minute": 30
+     },
+     "close": {
+      "day": 6,
+      "hour": 21,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: 10:30 AM – 9:00 PM",
+    "Tuesday: 10:30 AM – 9:00 PM",
+    "Wednesday: 10:30 AM – 9:00 PM",
+    "Thursday: 10:30 AM – 9:00 PM",
+    "Friday: 10:30 AM – 9:00 PM",
+    "Saturday: 10:30 AM – 9:00 PM",
+    "Sunday: 10:30 AM – 9:00 PM"
+   ],
+   "website": "http://bionic-burger.com/"
+  },
+  {
+   "id": "KS-032",
+   "name": "Thirsty DAWG",
+   "city": "Holcomb",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 15
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "301 E Jones Ave, Holcomb, KS 67851",
+   "phone": "620-277-0919",
+   "alt_phone": null,
+   "cuisine": "Bar",
+   "lat": 37.9888423,
+   "lng": -100.9846671,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=1833131042121514367&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJXXAATEqNCYcRf_1kcPiWcBk",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 1,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 22,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 22,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 22,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 22,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 0,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 0,
+      "hour": 0,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: 10:00 AM – 10:00 PM",
+    "Tuesday: 10:00 AM – 10:00 PM",
+    "Wednesday: 10:00 AM – 10:00 PM",
+    "Thursday: 10:00 AM – 10:00 PM",
+    "Friday: 10:00 AM – 12:00 AM",
+    "Saturday: 7:00 AM – 12:00 AM",
+    "Sunday: Closed"
+   ],
+   "website": null
+  },
+  {
+   "id": "KS-033",
+   "name": "Toot's Drive-In",
+   "city": "Howard",
+   "sources": [
+    {
+     "label": "Hidden Kansas burger video",
+     "rank": 1
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "1251 KS-99, Howard, KS 67349",
+   "phone": "620-374-2345",
+   "alt_phone": null,
+   "cuisine": "Burgers, ice cream, pies",
+   "lat": 37.4685,
+   "lng": -96.253469,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=542968353149923281&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJHXTN9rPyuYcR0a_HJdcCiQc",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 0,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 1,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 21,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: 10:00 AM – 9:00 PM",
+    "Tuesday: 10:00 AM – 9:00 PM",
+    "Wednesday: 10:00 AM – 9:00 PM",
+    "Thursday: 10:00 AM – 9:00 PM",
+    "Friday: 10:00 AM – 9:00 PM",
+    "Saturday: 10:00 AM – 9:00 PM",
+    "Sunday: 10:00 AM – 9:00 PM"
+   ],
+   "website": null
+  },
+  {
+   "id": "KS-034",
+   "name": "R & B Drive-In",
+   "city": "Hutchinson",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 45
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "201 E Ave A, Hutchinson, KS 67501",
+   "phone": "620-662-9713",
+   "alt_phone": null,
+   "cuisine": "Hamburger Restaurant",
+   "lat": 38.050698499999996,
+   "lng": -97.9279844,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=3513308145496248083&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJo68xJyi2pIcRE0_K3iTHwTA",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 1,
+      "hour": 10,
+      "minute": 45
+     },
+     "close": {
+      "day": 1,
+      "hour": 16,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 10,
+      "minute": 45
+     },
+     "close": {
+      "day": 2,
+      "hour": 16,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 10,
+      "minute": 45
+     },
+     "close": {
+      "day": 3,
+      "hour": 16,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 10,
+      "minute": 45
+     },
+     "close": {
+      "day": 4,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 10,
+      "minute": 45
+     },
+     "close": {
+      "day": 5,
+      "hour": 17,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 10,
+      "minute": 45
+     },
+     "close": {
+      "day": 6,
+      "hour": 16,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: 10:45 AM – 4:00 PM",
+    "Tuesday: 10:45 AM – 4:00 PM",
+    "Wednesday: 10:45 AM – 4:00 PM",
+    "Thursday: 10:45 AM – 8:00 PM",
+    "Friday: 10:45 AM – 5:30 PM",
+    "Saturday: 10:45 AM – 4:00 PM",
+    "Sunday: Closed"
+   ],
+   "website": "https://rbdrivein.com/?utm_source=google"
+  },
+  {
+   "id": "KS-035",
+   "name": "King's Sandwich Shop",
+   "city": "Iola",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 44
+    },
+    {
+     "label": "Hidden Kansas burger video",
+     "rank": 4
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "321 S. State St., Iola, KS 66749",
+   "phone": "620-365-6271",
+   "alt_phone": null,
+   "cuisine": "Burgers, sandwiches, American",
+   "lat": 37.919235,
+   "lng": -95.408867,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=14425958810467208906&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJGSxTt7j0uIcRyo5QKhtNM8g",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 1,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 20,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: 10:00 AM – 8:00 PM",
+    "Tuesday: 10:00 AM – 8:00 PM",
+    "Wednesday: 10:00 AM – 8:00 PM",
+    "Thursday: 10:00 AM – 8:00 PM",
+    "Friday: 10:00 AM – 8:00 PM",
+    "Saturday: Closed",
+    "Sunday: Closed"
+   ],
+   "website": null
+  },
+  {
+   "id": "KS-036",
+   "name": "Judy's Cafe",
+   "city": "Jetmore",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 36
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "303 Main St, Jetmore, KS 67854",
+   "phone": "620-357-8537",
+   "alt_phone": null,
+   "cuisine": "American Restaurant",
+   "lat": 38.086587699999995,
+   "lng": -99.8941356,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=18217535715369781264&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJWRDDc-fXpocREIibZTaw0fw",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 1,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 14,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 14,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 14,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 14,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 14,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 14,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: 7:00 AM – 2:00 PM",
+    "Tuesday: 7:00 AM – 2:00 PM",
+    "Wednesday: 7:00 AM – 2:00 PM",
+    "Thursday: 7:00 AM – 2:00 PM",
+    "Friday: 7:00 AM – 2:00 PM",
+    "Saturday: 7:00 AM – 2:00 PM",
+    "Sunday: Closed"
+   ],
+   "website": null
+  },
+  {
+   "id": "KS-037",
+   "name": "Wholly Cow Market",
+   "city": "Johnson City",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 38
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "likely",
+   "match_note": null,
+   "address": "112 S Main St, Johnson City, KS 67855",
+   "phone": "620-492-1478",
+   "alt_phone": null,
+   "cuisine": "Restaurant",
+   "lat": 37.5697125,
+   "lng": -101.7510839,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=8491051895432726135&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJ3-O5bPs9CYcRd8asHLZG1nU",
+   "google_name": "Wholly Cow Cafe (previously Wholly Cow Market)",
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 16,
+      "minute": 0
+     },
+     "close": {
+      "day": 0,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 1,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 14,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 14,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 20,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: 7:00 AM – 2:30 PM",
+    "Tuesday: 7:00 AM – 2:30 PM",
+    "Wednesday: 7:00 AM – 8:00 PM",
+    "Thursday: 7:00 AM – 8:00 PM",
+    "Friday: 7:00 AM – 8:00 PM",
+    "Saturday: Closed",
+    "Sunday: 4:00 – 8:00 PM"
+   ],
+   "website": "http://whollycowmarket.com/"
+  },
+  {
+   "id": "KS-038",
+   "name": "Main Street Grill",
+   "city": "La Crosse",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 9
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "901 Main St, La Crosse, KS 67548",
+   "phone": "785-514-5100",
+   "alt_phone": null,
+   "cuisine": "American Restaurant",
+   "lat": 38.5317259,
+   "lng": -99.30986,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=3463016430400518466&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJT7ZZfwBboYcRQjldeRgbDzA",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 2,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 21,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: Closed",
+    "Tuesday: 11:00 AM – 9:00 PM",
+    "Wednesday: 11:00 AM – 9:00 PM",
+    "Thursday: 11:00 AM – 9:00 PM",
+    "Friday: 11:00 AM – 9:00 PM",
+    "Saturday: 11:00 AM – 9:00 PM",
+    "Sunday: Closed"
+   ],
+   "website": null
+  },
+  {
+   "id": "KS-039",
+   "name": "Stone Post Bar",
+   "city": "La Crosse",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 2
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "610 Main St, La Crosse, KS 67548",
+   "phone": "785-514-5200",
+   "alt_phone": null,
+   "cuisine": "Bar",
+   "lat": 38.529204799999995,
+   "lng": -99.3092497,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=18052962806262736693&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJ95qQ2ohboYcRNSehCgYCifo",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 12,
+      "minute": 0
+     },
+     "close": {
+      "day": 0,
+      "hour": 22,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 16,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 22,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 16,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 22,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 22,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 2,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 12,
+      "minute": 0
+     },
+     "close": {
+      "day": 0,
+      "hour": 2,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: Closed",
+    "Tuesday: 4:00 – 10:00 PM",
+    "Wednesday: 4:00 – 10:00 PM",
+    "Thursday: 11:00 AM – 10:00 PM",
+    "Friday: 11:00 AM – 2:00 AM",
+    "Saturday: 12:00 PM – 2:00 AM",
+    "Sunday: 12:00 – 10:00 PM"
+   ],
+   "website": null
+  },
+  {
+   "id": "KS-040",
+   "name": "Sonny's Tavern",
+   "city": "Liebenthal",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 32
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "likely",
+   "match_note": null,
+   "address": "405 Main St, Liebenthal, KS 67553",
+   "phone": "785-514-5088",
+   "alt_phone": null,
+   "cuisine": "Bar & Grill",
+   "lat": 38.6555526,
+   "lng": -99.31908539999999,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=1103020179032251815&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJlTNYDAFnoYcRpx1OPwK3Tg8",
+   "google_name": "Sonny's Bar & Grill",
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 0,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 1,
+      "hour": 10,
+      "minute": 30
+     },
+     "close": {
+      "day": 2,
+      "hour": 0,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 10,
+      "minute": 30
+     },
+     "close": {
+      "day": 3,
+      "hour": 0,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 10,
+      "minute": 30
+     },
+     "close": {
+      "day": 4,
+      "hour": 0,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 10,
+      "minute": 30
+     },
+     "close": {
+      "day": 5,
+      "hour": 0,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 10,
+      "minute": 30
+     },
+     "close": {
+      "day": 6,
+      "hour": 0,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 10,
+      "minute": 30
+     },
+     "close": {
+      "day": 0,
+      "hour": 0,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: 10:30 AM – 12:00 AM",
+    "Tuesday: 10:30 AM – 12:00 AM",
+    "Wednesday: 10:30 AM – 12:00 AM",
+    "Thursday: 10:30 AM – 12:00 AM",
+    "Friday: 10:30 AM – 12:00 AM",
+    "Saturday: 10:30 AM – 12:00 AM",
+    "Sunday: 10:00 AM – 8:00 PM"
+   ],
+   "website": "https://www.facebook.com/sonnystavernliebenthalks?mibextid=JRoKGi"
+  },
+  {
+   "id": "KS-041",
+   "name": "Brant's Market",
+   "city": "Lucas",
+   "sources": [
+    {
+     "label": "Hidden Kansas small-town video",
+     "rank": 8
+    }
+   ],
+   "prior_hours_note": "Official listing: Tuesday-Saturday 9 am-5 pm. Closed Sunday-Monday.",
+   "notes": "Meat market rather than a conventional sit-down restaurant. Bring a cooler. This record is the Lucas store, not the Plainville branch.",
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "125 S. Main St., Lucas, KS 67648",
+   "phone": "785-525-6464",
+   "alt_phone": null,
+   "cuisine": "Meat market, Czech sausages",
+   "lat": 39.0585735,
+   "lng": -98.53827899999999,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=16023660470402296537&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJQRdtF1BUoocR2SrMA016X94",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 2,
+      "hour": 9,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 17,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 9,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 17,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 9,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 17,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 9,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 17,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 9,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 17,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: Closed",
+    "Tuesday: 9:00 AM – 5:00 PM",
+    "Wednesday: 9:00 AM – 5:00 PM",
+    "Thursday: 9:00 AM – 5:00 PM",
+    "Friday: 9:00 AM – 5:00 PM",
+    "Saturday: 9:00 AM – 5:00 PM",
+    "Sunday: Closed"
+   ],
+   "website": "https://www.brantsmarket.com/"
+  },
+  {
+   "id": "KS-042",
+   "name": "JD's Kwik Burger",
+   "city": "McPherson",
+   "sources": [
+    {
+     "label": "Hidden Kansas burger video",
+     "rank": 8
+    }
+   ],
+   "prior_hours_note": "Carryout only according to local lodging/visitor listings.",
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "629 W. Kansas Ave., McPherson, KS 67460",
+   "phone": "620-241-4545",
+   "alt_phone": null,
+   "cuisine": "Burgers, carryout",
+   "lat": 38.3692041,
+   "lng": -97.675823,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=5053813697302685912&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJTcQmaF1Wu4cR2Oi6DMjAIkY",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 1,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 14,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: 11:00 AM – 7:00 PM",
+    "Tuesday: 11:00 AM – 7:00 PM",
+    "Wednesday: 11:00 AM – 7:00 PM",
+    "Thursday: 11:00 AM – 7:00 PM",
+    "Friday: 11:00 AM – 7:00 PM",
+    "Saturday: 11:00 AM – 2:00 PM",
+    "Sunday: Closed"
+   ],
+   "website": null
+  },
+  {
+   "id": "KS-043",
+   "name": "Bob's Drive-In",
+   "city": "Meade",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 43
+    },
+    {
+     "label": "Hidden Kansas burger video",
+     "rank": 6
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "likely",
+   "match_note": null,
+   "address": "801 Carthage St., Meade, KS 67864",
+   "phone": "620-873-2862",
+   "alt_phone": null,
+   "cuisine": "American, burgers",
+   "lat": 37.2852204,
+   "lng": -100.3308227,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=3609245880660020660&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJG-a7XbOWp4cRtE3IfwGeFjI",
+   "google_name": "Bob's Drive-In Hamburger",
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 1,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 20,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: 11:00 AM – 8:00 PM",
+    "Tuesday: 11:00 AM – 8:00 PM",
+    "Wednesday: 11:00 AM – 8:00 PM",
+    "Thursday: 11:00 AM – 8:00 PM",
+    "Friday: 11:00 AM – 8:00 PM",
+    "Saturday: 11:00 AM – 8:00 PM",
+    "Sunday: Closed"
+   ],
+   "website": "https://bobsdriveinks.com/"
+  },
+  {
+   "id": "KS-044",
+   "name": "The Lunch Box Diner",
+   "city": "Medicine Lodge",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 20
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "118 N Main St, Medicine Lodge, KS 67104",
+   "phone": "620-930-4000",
+   "alt_phone": null,
+   "cuisine": "Diner",
+   "lat": 37.2814256,
+   "lng": -98.5789721,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=6785493650775821181&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJa8BzbKCZpYcRfUspOIbqKl4",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 1,
+      "hour": 10,
+      "minute": 30
+     },
+     "close": {
+      "day": 1,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 10,
+      "minute": 30
+     },
+     "close": {
+      "day": 2,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 10,
+      "minute": 30
+     },
+     "close": {
+      "day": 3,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 10,
+      "minute": 30
+     },
+     "close": {
+      "day": 4,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 10,
+      "minute": 30
+     },
+     "close": {
+      "day": 5,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 10,
+      "minute": 30
+     },
+     "close": {
+      "day": 6,
+      "hour": 20,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: 10:30 AM – 8:00 PM",
+    "Tuesday: 10:30 AM – 8:00 PM",
+    "Wednesday: 10:30 AM – 8:00 PM",
+    "Thursday: 10:30 AM – 8:00 PM",
+    "Friday: 10:30 AM – 8:00 PM",
+    "Saturday: 10:30 AM – 8:00 PM",
+    "Sunday: Closed"
+   ],
+   "website": null
+  },
+  {
+   "id": "KS-045",
+   "name": "Chancy's Grill & Shake",
+   "city": "Moran",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 3
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "811 Cedar St, Moran, KS 66755",
+   "phone": "620-237-4534",
+   "alt_phone": null,
+   "cuisine": "Diner",
+   "lat": 37.920913399999996,
+   "lng": -95.16962149999999,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=2786338088352196623&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJbZG-izytpYcRD6hfjLoPqyY",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 1,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 22,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: 7:00 AM – 9:00 PM",
+    "Tuesday: 7:00 AM – 9:00 PM",
+    "Wednesday: 7:00 AM – 9:00 PM",
+    "Thursday: 7:00 AM – 9:00 PM",
+    "Friday: 7:00 AM – 10:00 PM",
+    "Saturday: Closed",
+    "Sunday: Closed"
+   ],
+   "website": "https://www.facebook.com/chancysgrill/"
+  },
+  {
+   "id": "KS-046",
+   "name": "Gebhardt's Chicken Dinners",
+   "city": "Mulberry",
+   "sources": [
+    {
+     "label": "Hidden Kansas fried chicken video",
+     "rank": 5
+    }
+   ],
+   "prior_hours_note": "Video says cash preferred/required and Monday noodles 4-8 pm. Confirm by phone.",
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "124 N. 260th St., Mulberry, KS 66756",
+   "phone": "620-764-3451",
+   "alt_phone": null,
+   "cuisine": "Fried chicken, American",
+   "lat": 37.5168495,
+   "lng": -94.6289596,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=456034487445321241&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJIzHWuiTHx4cRGXaBPfMoVAY",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 0,
+      "hour": 18,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 1,
+      "hour": 16,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 16,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 16,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 20,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: 4:00 – 8:00 PM",
+    "Tuesday: Closed",
+    "Wednesday: Closed",
+    "Thursday: Closed",
+    "Friday: 4:00 – 8:00 PM",
+    "Saturday: 4:00 – 8:00 PM",
+    "Sunday: 11:00 AM – 6:00 PM"
+   ],
+   "website": "https://gebhardts-dinners.edan.io/"
+  },
+  {
+   "id": "KS-047",
+   "name": "Beef Burger Bob's",
+   "city": "Neodesha",
+   "sources": [
+    {
+     "label": "Hidden Kansas burger video",
+     "rank": 2
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "621 Main St., Suite A, Neodesha, KS 66757",
+   "phone": "620-325-5500",
+   "alt_phone": null,
+   "cuisine": "Burgers, American",
+   "lat": 37.4173761,
+   "lng": -95.6820673,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=12912099559687155912&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJpZx7png0uIcRyHChZyP-MLM",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 1,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 17,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 17,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 17,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 17,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 17,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: 11:00 AM – 5:00 PM",
+    "Tuesday: 11:00 AM – 5:00 PM",
+    "Wednesday: 11:00 AM – 5:00 PM",
+    "Thursday: 11:00 AM – 5:00 PM",
+    "Friday: 11:00 AM – 5:00 PM",
+    "Saturday: Closed",
+    "Sunday: Closed"
+   ],
+   "website": "http://www.kansastravel.org/beefburgerbobs.htm"
+  },
+  {
+   "id": "KS-048",
+   "name": "Louie's Bar & Grill",
+   "city": "Ness City",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 1
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "917 S Pennsylvania Ave, Ness City, KS 67560",
+   "phone": "785-798-6612",
+   "alt_phone": null,
+   "cuisine": "Bar & Grill",
+   "lat": 38.444423,
+   "lng": -99.9051691,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=8968973276723681931&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJXSffaM3ZoIcRixoW76wxeHw",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 1,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 23,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 23,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 23,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 23,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 2,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 0,
+      "hour": 2,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: 11:00 AM – 11:00 PM",
+    "Tuesday: 11:00 AM – 11:00 PM",
+    "Wednesday: 11:00 AM – 11:00 PM",
+    "Thursday: 11:00 AM – 11:00 PM",
+    "Friday: 11:00 AM – 2:00 AM",
+    "Saturday: 11:00 AM – 2:00 AM",
+    "Sunday: Closed"
+   ],
+   "website": "http://louiesbargrill.com/"
+  },
+  {
+   "id": "KS-049",
+   "name": "Town & Country Kitchen",
+   "city": "Norton",
+   "sources": [
+    {
+     "label": "Hidden Kansas small-town video",
+     "rank": 10
+    }
+   ],
+   "prior_hours_note": "Listings generally show Monday-Saturday 6 am-8:30 pm, Sunday 7 am-2 pm. Call to confirm.",
+   "notes": "The video's state-inspired pie rotation describes a 2024 project. Do not assume it is still running.",
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "419 E. Holme St., Norton, KS 67654",
+   "phone": "785-877-3511",
+   "alt_phone": null,
+   "cuisine": "American diner, comfort food",
+   "lat": 39.8388902,
+   "lng": -99.88253979999999,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=7145672503231220871&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJDw-Ii5INwocRh4xfREiHKmM",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 7,
+      "minute": 0
+     },
+     "close": {
+      "day": 0,
+      "hour": 14,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 1,
+      "hour": 6,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 20,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 6,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 20,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 6,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 20,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 6,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 20,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 6,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 20,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 6,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 20,
+      "minute": 30
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: 6:00 AM – 8:30 PM",
+    "Tuesday: 6:00 AM – 8:30 PM",
+    "Wednesday: 6:00 AM – 8:30 PM",
+    "Thursday: 6:00 AM – 8:30 PM",
+    "Friday: 6:00 AM – 8:30 PM",
+    "Saturday: 6:00 AM – 8:30 PM",
+    "Sunday: 7:00 AM – 2:00 PM"
+   ],
+   "website": "https://www.facebook.com/TC-103750528936421/"
+  },
+  {
+   "id": "KS-050",
+   "name": "The Eagle Grill",
+   "city": "Norwich",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 7
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "426 S Main St, Norwich, KS 67118",
+   "phone": "620-478-2401",
+   "alt_phone": null,
+   "cuisine": "Hamburger Restaurant",
+   "lat": 37.4555602,
+   "lng": -97.8488517,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=15718353511246693423&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJ2z9fDFQ1pYcRL4TfMz3PIto",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": null,
+   "hours_text": null,
+   "website": null
+  },
+  {
+   "id": "KS-051",
+   "name": "The Chicken House",
+   "city": "Olpe",
+   "sources": [
+    {
+     "label": "Hidden Kansas fried chicken video",
+     "rank": 4
+    }
+   ],
+   "prior_hours_note": "Listings show Wednesday-Saturday 11 am-8 pm. Closed Sunday-Tuesday. No reservations.",
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "8 E. Highway 99, Olpe, KS 66865",
+   "phone": "620-475-3386",
+   "alt_phone": null,
+   "cuisine": "Fried chicken, steaks, American",
+   "lat": 38.260248,
+   "lng": -96.165362,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=4102734665364835843&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJ13_-1hdEuYcRA47A4HDX7zg",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 3,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 20,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: Closed",
+    "Tuesday: Closed",
+    "Wednesday: 11:00 AM – 8:00 PM",
+    "Thursday: 11:00 AM – 8:00 PM",
+    "Friday: 11:00 AM – 8:00 PM",
+    "Saturday: 11:00 AM – 8:00 PM",
+    "Sunday: Closed"
+   ],
+   "website": null
+  },
+  {
+   "id": "KS-052",
+   "name": "Grandstand Burgers",
+   "city": "Overland Park",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 8
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "4942 Merriam Dr, Overland Park, KS 66203",
+   "phone": "913-362-0111",
+   "alt_phone": null,
+   "cuisine": "Hamburger Restaurant",
+   "lat": 39.0395843,
+   "lng": -94.6862561,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=4483294312010540949&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJfxBQAKDtwIcRlefqWmzcNz4",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 1,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 19,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: 11:00 AM – 7:00 PM",
+    "Tuesday: 11:00 AM – 7:00 PM",
+    "Wednesday: 11:00 AM – 7:00 PM",
+    "Thursday: 11:00 AM – 7:00 PM",
+    "Friday: 11:00 AM – 7:00 PM",
+    "Saturday: 11:00 AM – 7:00 PM",
+    "Sunday: Closed"
+   ],
+   "website": "https://grandstandburgers.com/"
+  },
+  {
+   "id": "KS-053",
+   "name": "Boudreux Burger Barn",
+   "city": "Peck",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 14
+    },
+    {
+     "label": "Hidden Kansas burger video",
+     "rank": 11
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": "Sources vary between Boudreux and Boudreaux. Some directories append suite 9046, which was not retained as a confirmed suite.",
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "1499 N. Meridian Rd., Peck, KS 67120",
+   "phone": "316-524-2763",
+   "alt_phone": null,
+   "cuisine": "Burgers, American",
+   "lat": 37.4767422,
+   "lng": -97.36932469999999,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=1482275657775486409&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJvaQA6evruocRyZXqeNsZkhQ",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 2,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 19,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: Closed",
+    "Tuesday: 11:00 AM – 7:00 PM",
+    "Wednesday: 11:00 AM – 7:00 PM",
+    "Thursday: 11:00 AM – 7:00 PM",
+    "Friday: 11:00 AM – 7:00 PM",
+    "Saturday: 11:00 AM – 7:00 PM",
+    "Sunday: Closed"
+   ],
+   "website": "https://www.facebook.com/Boudreux-Burger-Barn-172450769489260/"
+  },
+  {
+   "id": "KS-054",
+   "name": "5th Street Bar & Grill",
+   "city": "Pittsburg",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 21
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "111 W 5th St, Pittsburg, KS 66762",
+   "phone": "620-232-2446",
+   "alt_phone": null,
+   "cuisine": "Bar & Grill",
+   "lat": 37.411947,
+   "lng": -94.7057152,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=991372668279073080&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJW32dffPCx4cROCnOdDAQwg0",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 1,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 2,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 2,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 2,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 2,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 2,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 0,
+      "hour": 2,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: 11:00 AM – 2:00 AM",
+    "Tuesday: 11:00 AM – 2:00 AM",
+    "Wednesday: 11:00 AM – 2:00 AM",
+    "Thursday: 11:00 AM – 2:00 AM",
+    "Friday: 11:00 AM – 2:00 AM",
+    "Saturday: 11:00 AM – 2:00 AM",
+    "Sunday: Closed"
+   ],
+   "website": "https://www.facebook.com/5th-Street-Bar-Grill-254355563051/?__tn__=%2Cd%2CP-R&eid=ARDMaIAAmZ6qvkdHMCLvKZHJV8cfpxM0G_l4948_JqbO7omhjeG_fzAQ1LrcbUhxcZT4bQjKOYLnTlBV"
+  },
+  {
+   "id": "KS-055",
+   "name": "Bob's Grill",
+   "city": "Pittsburg",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 52
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "1014 N Broadway St, Pittsburg, KS 66762",
+   "phone": "620-232-9738",
+   "alt_phone": null,
+   "cuisine": "Diner",
+   "lat": 37.417618999999995,
+   "lng": -94.7046819,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=2579100797364257652&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJu0LZgF_Cx4cRdMPSsoLOyiM",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 1,
+      "hour": 5,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 13,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 5,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 13,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 5,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 13,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 5,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 13,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 5,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 13,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 5,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 13,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: 5:00 AM – 1:30 PM",
+    "Tuesday: 5:00 AM – 1:30 PM",
+    "Wednesday: 5:00 AM – 1:30 PM",
+    "Thursday: 5:00 AM – 1:30 PM",
+    "Friday: 5:00 AM – 1:30 PM",
+    "Saturday: 5:00 AM – 1:00 PM",
+    "Sunday: Closed"
+   ],
+   "website": "https://findbz.me/bob-s-grill"
+  },
+  {
+   "id": "KS-056",
+   "name": "Chicken Annie's Original",
+   "city": "Pittsburg",
+   "sources": [
+    {
+     "label": "Hidden Kansas fried chicken video",
+     "rank": 1
+    }
+   ],
+   "prior_hours_note": "Video says Tuesday-Saturday evenings, Sunday from 11 am, closed Monday. Official catering page has an inconsistent weekday label.",
+   "notes": "Distinct from Chicken Annie's of Girard and Pichler's Chicken Annie's.",
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "1143 E. 600th Ave., Pittsburg, KS 66762",
+   "phone": "620-231-9460",
+   "alt_phone": null,
+   "cuisine": "Fried chicken, German-style sides",
+   "lat": 37.4836615,
+   "lng": -94.6413936,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=439110935099885508&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJ5QfQCcrGx4cRxEeepxEJGAY",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 0,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 16,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 16,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 16,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 16,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 16,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 20,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: Closed",
+    "Tuesday: 4:00 – 8:00 PM",
+    "Wednesday: 4:00 – 8:00 PM",
+    "Thursday: 4:00 – 8:00 PM",
+    "Friday: 4:00 – 8:00 PM",
+    "Saturday: 4:00 – 8:00 PM",
+    "Sunday: 11:00 AM – 8:00 PM"
+   ],
+   "website": "http://www.chickenanniesoriginal.com"
+  },
+  {
+   "id": "KS-057",
+   "name": "Chicken Mary's",
+   "city": "Pittsburg",
+   "sources": [
+    {
+     "label": "Hidden Kansas fried chicken video",
+     "rank": 2
+    }
+   ],
+   "prior_hours_note": "Official listing: Tuesday-Saturday 4-8 pm and Sunday 11 am-8 pm. Closed Monday.",
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "1133 E. 600th Ave., Pittsburg, KS 66762",
+   "phone": "620-231-9510",
+   "alt_phone": null,
+   "cuisine": "Fried chicken, American",
+   "lat": 37.483574999999995,
+   "lng": -94.6432083,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=12524288798127344974&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJc4TnYrXGx4cRTs3ILE42z60",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 0,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 16,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 16,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 16,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 16,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 16,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 20,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: Closed",
+    "Tuesday: 4:00 – 8:00 PM",
+    "Wednesday: 4:00 – 8:00 PM",
+    "Thursday: 4:00 – 8:00 PM",
+    "Friday: 4:00 – 8:00 PM",
+    "Saturday: 4:00 – 8:00 PM",
+    "Sunday: 11:00 AM – 8:00 PM"
+   ],
+   "website": "https://www.chickenmarys1942.com/"
+  },
+  {
+   "id": "KS-058",
+   "name": "Pichler's Chicken Annie's",
+   "city": "Pittsburg",
+   "sources": [
+    {
+     "label": "Hidden Kansas fried chicken video",
+     "rank": 3
+    }
+   ],
+   "prior_hours_note": "Official listing: Tuesday-Friday 4-8:30 pm, Saturday 4-9 pm, Sunday 11 am-8 pm. Closed Monday.",
+   "notes": "South of Pittsburg on Langdon Lane, not beside the original Chicken Annie's and Chicken Mary's.",
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "1271 S. 220th St., Pittsburg, KS 66762",
+   "phone": "620-232-9260",
+   "alt_phone": null,
+   "cuisine": "Fried chicken, German-style sides",
+   "lat": 37.3438406,
+   "lng": -94.7056381,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=16251789436763148791&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJmzfMlxLdx4cR95G2FmP0ieE",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 0,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 16,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 20,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 16,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 20,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 16,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 20,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 16,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 20,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 16,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 21,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: Closed",
+    "Tuesday: 4:00 – 8:30 PM",
+    "Wednesday: 4:00 – 8:30 PM",
+    "Thursday: 4:00 – 8:30 PM",
+    "Friday: 4:00 – 8:30 PM",
+    "Saturday: 4:00 – 9:00 PM",
+    "Sunday: 11:00 AM – 8:00 PM"
+   ],
+   "website": "https://www.pichlerschickenannies.com/menu/"
+  },
+  {
+   "id": "KS-059",
+   "name": "Cardinal Drive-In",
+   "city": "Plainville",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 46
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "400 N Broadway St, Plainville, KS 67663",
+   "phone": "785-434-2513",
+   "alt_phone": null,
+   "cuisine": "American Restaurant",
+   "lat": 39.237766199999996,
+   "lng": -99.3021469,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=6343233120977277151&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJz4dmkV-MoYcR39BXZ-qwB1g",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 8,
+      "minute": 0
+     },
+     "close": {
+      "day": 0,
+      "hour": 13,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 1,
+      "hour": 8,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 8,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 14,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 8,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 8,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 8,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 14,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: 8:00 AM – 8:00 PM",
+    "Tuesday: 8:00 AM – 2:00 PM",
+    "Wednesday: Closed",
+    "Thursday: 8:00 AM – 8:00 PM",
+    "Friday: 8:00 AM – 8:00 PM",
+    "Saturday: 8:00 AM – 2:00 PM",
+    "Sunday: 8:00 AM – 1:30 PM"
+   ],
+   "website": null
+  },
+  {
+   "id": "KS-060",
+   "name": "The Handle-Bar Tavern & Eatery",
+   "city": "Plainville",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 23
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "105 E Mill St, Plainville, KS 67663",
+   "phone": "785-688-4227",
+   "alt_phone": null,
+   "cuisine": "Restaurant",
+   "lat": 39.234668500000005,
+   "lng": -99.2973359,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=13756398342193385292&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJ-5O_iIWNoYcRTI81X2iL6L4",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 0,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 23,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 23,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: Closed",
+    "Tuesday: Closed",
+    "Wednesday: 11:00 AM – 9:00 PM",
+    "Thursday: 11:00 AM – 9:00 PM",
+    "Friday: 11:00 AM – 11:00 PM",
+    "Saturday: 11:00 AM – 11:00 PM",
+    "Sunday: 11:00 AM – 9:00 PM"
+   ],
+   "website": "https://www.thehandlebartavern.com/"
+  },
+  {
+   "id": "KS-061",
+   "name": "Cookee's Drive-In",
+   "city": "Pleasanton",
+   "sources": [
+    {
+     "label": "Hidden Kansas burger video",
+     "rank": 5
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "102 E. 12th St., Pleasanton, KS 66075",
+   "phone": "913-352-8789",
+   "alt_phone": null,
+   "cuisine": "American diner, burgers",
+   "lat": 38.1734582,
+   "lng": -94.7132206,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=8211482020165588574&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJFZV57NsUx4cRXhZ6G2QL9XE",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 0,
+      "hour": 18,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 1,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 19,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: 11:00 AM – 7:00 PM",
+    "Tuesday: 11:00 AM – 7:00 PM",
+    "Wednesday: 11:00 AM – 7:00 PM",
+    "Thursday: 11:00 AM – 7:00 PM",
+    "Friday: 11:00 AM – 7:00 PM",
+    "Saturday: 11:00 AM – 7:00 PM",
+    "Sunday: 11:00 AM – 6:00 PM"
+   ],
+   "website": "http://www.cookeesdrivein.com/"
+  },
+  {
+   "id": "KS-062",
+   "name": "Louis Rose Hill Cafe",
+   "city": "Rose Hill",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 55
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "107 S Rose Hill Rd #8544, Rose Hill, KS 67133",
+   "phone": "316-776-9005",
+   "alt_phone": null,
+   "cuisine": "American Restaurant",
+   "lat": 37.5591861,
+   "lng": -97.1355139,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=12560710642799000895&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJWblRMqj3uocRP72AtsebUK4",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 1,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 20,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: 11:00 AM – 8:00 PM",
+    "Tuesday: 11:00 AM – 8:00 PM",
+    "Wednesday: 11:00 AM – 8:00 PM",
+    "Thursday: 11:00 AM – 8:00 PM",
+    "Friday: 11:00 AM – 8:00 PM",
+    "Saturday: 11:00 AM – 8:00 PM",
+    "Sunday: Closed"
+   ],
+   "website": "https://afes.io/louis-rose-hill-cafe"
+  },
+  {
+   "id": "KS-063",
+   "name": "Cozy Inn",
+   "city": "Salina",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 48
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "108 N 7th St, Salina, KS 67401",
+   "phone": "785-825-2699",
+   "alt_phone": null,
+   "cuisine": "Hamburger Restaurant",
+   "lat": 38.841,
+   "lng": -97.6101528,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=5036997844531634279&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJ43qBmPXFvIcRZ2C3OdoC50U",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 0,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 1,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 21,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: 10:00 AM – 9:00 PM",
+    "Tuesday: 10:00 AM – 9:00 PM",
+    "Wednesday: 10:00 AM – 9:00 PM",
+    "Thursday: 10:00 AM – 9:00 PM",
+    "Friday: 10:00 AM – 9:00 PM",
+    "Saturday: 10:00 AM – 9:00 PM",
+    "Sunday: 11:00 AM – 8:00 PM"
+   ],
+   "website": "https://www.cozyburger.com/"
+  },
+  {
+   "id": "KS-064",
+   "name": "Jiffy Burger",
+   "city": "Smith Center",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 50
+    },
+    {
+     "label": "Hidden Kansas burger video",
+     "rank": 9
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "815 US Highway 36, Smith Center, KS 66967",
+   "phone": "785-282-6435",
+   "alt_phone": null,
+   "cuisine": "Burgers, ice cream, diner",
+   "lat": 39.784762099999995,
+   "lng": -98.7750488,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=1818918352326814364&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJA2LbibyZmIcRnOrguZoYPhk",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 1,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 20,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: 11:00 AM – 8:00 PM",
+    "Tuesday: 11:00 AM – 8:00 PM",
+    "Wednesday: 11:00 AM – 8:00 PM",
+    "Thursday: 11:00 AM – 8:00 PM",
+    "Friday: 11:00 AM – 8:00 PM",
+    "Saturday: 11:00 AM – 8:00 PM",
+    "Sunday: Closed"
+   ],
+   "website": "http://kansastravel.org/jiffyburger.htm"
+  },
+  {
+   "id": "KS-065",
+   "name": "Chef Stan's Place",
+   "city": "Strong City",
+   "sources": [
+    {
+     "label": "Hidden Kansas small-town video",
+     "rank": 7
+    }
+   ],
+   "prior_hours_note": "Kansas Tourism lists Sunday only 11 am-2 pm. Other directories conflict. Call ahead.",
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "225 Church St., Strong City, KS 66869",
+   "phone": "213-400-4559",
+   "alt_phone": null,
+   "cuisine": "American comfort food, brunch",
+   "lat": 38.389606799999996,
+   "lng": -96.53677019999999,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=1391075448993199108&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJeQ282u75u4cRBLQBKcAXThM",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 0,
+      "hour": 14,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: Closed",
+    "Tuesday: Closed",
+    "Wednesday: Closed",
+    "Thursday: Closed",
+    "Friday: Closed",
+    "Saturday: Closed",
+    "Sunday: 11:00 AM – 2:00 PM"
+   ],
+   "website": "https://www.heartoftheflinthills.com/business-directory-2/chef-stan's-place"
+  },
+  {
+   "id": "KS-066",
+   "name": "Black Bison Pub",
+   "city": "Syracuse",
+   "sources": [
+    {
+     "label": "Hidden Kansas small-town video",
+     "rank": 11
+    }
+   ],
+   "prior_hours_note": "Hours conflict across directories. Call ahead. Syracuse uses Mountain Time.",
+   "notes": "Kansas Tourism and the local Rotary meeting address support 122 N. Main. Some directories instead list 112 N. Main.",
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "122 N. Main St., Syracuse, KS 67878",
+   "phone": "620-384-6348",
+   "alt_phone": null,
+   "cuisine": "American pub food",
+   "lat": 37.9815636,
+   "lng": -101.75255609999999,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=6160910460271454055&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJT7635CpcCYcRZ-d39Wvzf1U",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Denver",
+   "hours": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 0,
+      "hour": 14,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 1,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 14,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 1,
+      "hour": 16,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 14,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 16,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 14,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 16,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 14,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 16,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 14,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 16,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 14,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 16,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 21,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: 11:00 AM – 2:00 PM, 4:00 – 8:00 PM",
+    "Tuesday: 11:00 AM – 2:00 PM, 4:00 – 8:00 PM",
+    "Wednesday: 11:00 AM – 2:00 PM, 4:00 – 8:00 PM",
+    "Thursday: 11:00 AM – 2:00 PM, 4:00 – 8:00 PM",
+    "Friday: 11:00 AM – 2:00 PM, 4:00 – 9:00 PM",
+    "Saturday: 11:00 AM – 2:00 PM, 4:00 – 9:00 PM",
+    "Sunday: 11:00 AM – 2:00 PM"
+   ],
+   "website": "https://blackbisonpub.store/"
+  },
+  {
+   "id": "KS-067",
+   "name": "Big Ed's Steakhouse",
+   "city": "Thayer",
+   "sources": [
+    {
+     "label": "Hidden Kansas small-town video",
+     "rank": 9
+    }
+   ],
+   "prior_hours_note": "Directories list Wednesday-Saturday lunch 11 am-2 pm and dinner 5-10 pm.",
+   "notes": "Unrelated to the Big Ed's in Bird City. Some sources misspell Galveston.",
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "611 N. Galveston St., Thayer, KS 66776",
+   "phone": "620-839-5335",
+   "alt_phone": null,
+   "cuisine": "Steakhouse",
+   "lat": 37.493165,
+   "lng": -95.4708792,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=1824026118553376566&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJxf07NzY_uIcRNpdoORc-UBk",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 3,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 14,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 17,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 22,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 14,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 17,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 22,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 14,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 17,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 22,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 14,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 17,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 22,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: Closed",
+    "Tuesday: Closed",
+    "Wednesday: 11:00 AM – 2:00 PM, 5:00 – 10:00 PM",
+    "Thursday: 11:00 AM – 2:00 PM, 5:00 – 10:00 PM",
+    "Friday: 11:00 AM – 2:00 PM, 5:00 – 10:00 PM",
+    "Saturday: 11:00 AM – 2:00 PM, 5:00 – 10:00 PM",
+    "Sunday: Closed"
+   ],
+   "website": null
+  },
+  {
+   "id": "KS-068",
+   "name": "Mama C's Grocery",
+   "city": "Thayer",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 26
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "220 S Galveston St, Thayer, KS 66776",
+   "phone": "620-839-5686",
+   "alt_phone": null,
+   "cuisine": "Grocery Store",
+   "lat": 37.4860561,
+   "lng": -95.4709486,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=5070544124871736596&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJKxZS-jY_uIcRFH3sRAQxXkY",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 2,
+      "hour": 8,
+      "minute": 30
+     },
+     "close": {
+      "day": 2,
+      "hour": 18,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 8,
+      "minute": 30
+     },
+     "close": {
+      "day": 3,
+      "hour": 18,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 8,
+      "minute": 30
+     },
+     "close": {
+      "day": 4,
+      "hour": 18,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 8,
+      "minute": 30
+     },
+     "close": {
+      "day": 5,
+      "hour": 18,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 8,
+      "minute": 30
+     },
+     "close": {
+      "day": 6,
+      "hour": 15,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: Closed",
+    "Tuesday: 8:30 AM – 6:00 PM",
+    "Wednesday: 8:30 AM – 6:00 PM",
+    "Thursday: 8:30 AM – 6:00 PM",
+    "Friday: 8:30 AM – 6:00 PM",
+    "Saturday: 8:30 AM – 3:00 PM",
+    "Sunday: Closed"
+   ],
+   "website": "http://mama-cs-grocery.edan.io/"
+  },
+  {
+   "id": "KS-069",
+   "name": "Bobo's Drive-In",
+   "city": "Topeka",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 29
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "2300 SW 10th Ave, Topeka, KS 66604",
+   "phone": "785-234-4511",
+   "alt_phone": null,
+   "cuisine": "Fast Food Restaurant",
+   "lat": 39.0515062,
+   "lng": -95.70626519999999,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=15620185200895790085&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJn3iEgPQCv4cRBQw1Ua4Lxtg",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 1,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 20,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: 11:00 AM – 8:00 PM",
+    "Tuesday: 11:00 AM – 8:00 PM",
+    "Wednesday: 11:00 AM – 8:00 PM",
+    "Thursday: 11:00 AM – 8:00 PM",
+    "Friday: 11:00 AM – 8:00 PM",
+    "Saturday: 11:00 AM – 8:00 PM",
+    "Sunday: Closed"
+   ],
+   "website": "https://m.facebook.com/Bobos-Drive-In-269473363065750/"
+  },
+  {
+   "id": "KS-070",
+   "name": "Prize Package",
+   "city": "Topeka",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 40
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "1420 SE 6th St, Topeka, KS 66607",
+   "phone": "785-232-5764",
+   "alt_phone": null,
+   "cuisine": "Hamburger Restaurant",
+   "lat": 39.047438199999995,
+   "lng": -95.65570679999999,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=10949267300251887682&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJPydYXWUDv4cRQmhQDpmc85c",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 1,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 17,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 17,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 17,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 17,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 10,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 17,
+      "minute": 30
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: 10:00 AM – 5:30 PM",
+    "Tuesday: 10:00 AM – 5:30 PM",
+    "Wednesday: 10:00 AM – 5:30 PM",
+    "Thursday: 10:00 AM – 5:30 PM",
+    "Friday: 10:00 AM – 5:30 PM",
+    "Saturday: Closed",
+    "Sunday: Closed"
+   ],
+   "website": "https://prizepackage.shop/"
+  },
+  {
+   "id": "KS-071",
+   "name": "Big Larry's Burgers",
+   "city": "Valley Center",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 28
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "328 S Meridian Ave, Valley Center, KS 67147",
+   "phone": "316-755-9858",
+   "alt_phone": null,
+   "cuisine": "Hamburger Restaurant",
+   "lat": 37.829121199999996,
+   "lng": -97.3714066,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=877289121010847003&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJRXpEu7Ueu4cRG40qt87BLAw",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 2,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 21,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: Closed",
+    "Tuesday: 11:00 AM – 8:00 PM",
+    "Wednesday: 11:00 AM – 8:00 PM",
+    "Thursday: 11:00 AM – 8:00 PM",
+    "Friday: 11:00 AM – 9:00 PM",
+    "Saturday: 11:00 AM – 9:00 PM",
+    "Sunday: Closed"
+   ],
+   "website": "http://www.biglarrysburgers.com/"
+  },
+  {
+   "id": "KS-072",
+   "name": "His & Hers Bar",
+   "city": "Walnut",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 39
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "203 Main St, Walnut, KS 66780",
+   "phone": "620-354-6788",
+   "alt_phone": null,
+   "cuisine": "Bar",
+   "lat": 37.6005439,
+   "lng": -95.075592,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=10681565497037414710&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJeYTRVZN1uIcRNuH75zmLPJQ",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 2,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 20,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 20,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 20,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 21,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 21,
+      "minute": 30
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: Closed",
+    "Tuesday: 11:00 AM – 8:30 PM",
+    "Wednesday: 11:00 AM – 8:30 PM",
+    "Thursday: 11:00 AM – 8:30 PM",
+    "Friday: 11:00 AM – 9:30 PM",
+    "Saturday: 11:00 AM – 9:30 PM",
+    "Sunday: Closed"
+   ],
+   "website": null
+  },
+  {
+   "id": "KS-073",
+   "name": "Smash Brothers Food Truck",
+   "city": "Wellington",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 12
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "unresolved",
+   "match_note": "Food truck with no fixed location, and no Google listing found. The location is the town center only.",
+   "address": null,
+   "phone": null,
+   "alt_phone": null,
+   "cuisine": "Burgers",
+   "lat": 37.26530040000001,
+   "lng": -97.3717118,
+   "location_precision": "town center",
+   "maps_url": "https://www.google.com/maps/search/?api=1&query=Smash+Brothers+Food+Truck,+Wellington,+KS",
+   "google_place_id": null,
+   "google_name": null,
+   "tz": "America/Chicago",
+   "hours": null,
+   "hours_text": null
+  },
+  {
+   "id": "KS-074",
+   "name": "Blackbird Burgers",
+   "city": "Wichita",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 4
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "5510 E Central Ave, Wichita, KS 67208",
+   "phone": "316-364-4558",
+   "alt_phone": null,
+   "cuisine": "Hamburger Restaurant",
+   "lat": 37.6940733,
+   "lng": -97.2722689,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=8556765567043185050&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJb4URPADjuocRminnkfK8v3Y",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 1,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 22,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 22,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 22,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 22,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 22,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 22,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: 11:00 AM – 10:00 PM",
+    "Tuesday: 11:00 AM – 10:00 PM",
+    "Wednesday: 11:00 AM – 10:00 PM",
+    "Thursday: 11:00 AM – 10:00 PM",
+    "Friday: 11:00 AM – 10:00 PM",
+    "Saturday: 11:00 AM – 10:00 PM",
+    "Sunday: Closed"
+   ],
+   "website": "https://blackbirdburgers.com/"
+  },
+  {
+   "id": "KS-075",
+   "name": "Burger Central",
+   "city": "Wichita",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 11
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "3302 W Central Ave, Wichita, KS 67203",
+   "phone": "316-295-3024",
+   "alt_phone": null,
+   "cuisine": "Hamburger Restaurant",
+   "lat": 37.6950815,
+   "lng": -97.3806963,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=3953329101721635235&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJRf8JQ3DhuocRowlVVN8L3TY",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 0,
+      "hour": 14,
+      "minute": 45
+     }
+    },
+    {
+     "open": {
+      "day": 1,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 20,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 20,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 20,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 20,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 20,
+      "minute": 45
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 20,
+      "minute": 45
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: 11:00 AM – 8:30 PM",
+    "Tuesday: 11:00 AM – 8:30 PM",
+    "Wednesday: 11:00 AM – 8:30 PM",
+    "Thursday: 11:00 AM – 8:30 PM",
+    "Friday: 11:00 AM – 8:45 PM",
+    "Saturday: 11:00 AM – 8:45 PM",
+    "Sunday: 11:00 AM – 2:45 PM"
+   ],
+   "website": "https://www.burgercentralwichita.com/"
+  },
+  {
+   "id": "KS-076",
+   "name": "Buster's Burger Joint",
+   "city": "Wichita",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 17
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "1202 E MacArthur Rd, Wichita, KS 67216",
+   "phone": "316-524-7800",
+   "alt_phone": null,
+   "cuisine": "Hamburger Restaurant",
+   "lat": 37.6228996,
+   "lng": -97.3221789,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=14983925356884747573&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJoQHSJ7PluocRNWUVTrmY8c8",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 2,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 14,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 14,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 14,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 14,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 14,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: Closed",
+    "Tuesday: 11:00 AM – 2:00 PM",
+    "Wednesday: 11:00 AM – 2:00 PM",
+    "Thursday: 11:00 AM – 2:00 PM",
+    "Friday: 11:00 AM – 2:00 PM",
+    "Saturday: 11:00 AM – 2:00 PM",
+    "Sunday: Closed"
+   ],
+   "website": null
+  },
+  {
+   "id": "KS-077",
+   "name": "Sport Burger",
+   "city": "Wichita",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 18
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "134 N Hillside St, Wichita, KS 67214",
+   "phone": "316-350-7679",
+   "alt_phone": null,
+   "cuisine": "Fast Food Restaurant",
+   "lat": 37.6873803,
+   "lng": -97.298789,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=3080409411992157811&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJ2bjlk3LjuocRc_6PHArQvyo",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 2,
+      "hour": 17,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 17,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 17,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 17,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 17,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 20,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: Closed",
+    "Tuesday: 5:00 – 8:00 PM",
+    "Wednesday: 5:00 – 8:00 PM",
+    "Thursday: 5:00 – 8:00 PM",
+    "Friday: 5:00 – 8:00 PM",
+    "Saturday: 5:00 – 8:00 PM",
+    "Sunday: Closed"
+   ],
+   "website": "https://sites.google.com/view/sport-burger-drive-in/?fs=e&s=cl"
+  },
+  {
+   "id": "KS-078",
+   "name": "Tanker BBQ Co.",
+   "city": "Wichita",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 16
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "620 W Maple St, Wichita, KS 67213",
+   "phone": "316-308-4193",
+   "alt_phone": null,
+   "cuisine": "Restaurant",
+   "lat": 37.6808471,
+   "lng": -97.3478045,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=4620442517918776952&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJM2gJIrHjuocReP6oaf0bH0A",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 2,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 19,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: Closed",
+    "Tuesday: 11:00 AM – 7:00 PM",
+    "Wednesday: 11:00 AM – 7:00 PM",
+    "Thursday: 11:00 AM – 7:00 PM",
+    "Friday: 11:00 AM – 7:00 PM",
+    "Saturday: 11:00 AM – 7:00 PM",
+    "Sunday: Closed"
+   ],
+   "website": null
+  },
+  {
+   "id": "KS-079",
+   "name": "TJ's Burger House",
+   "city": "Wichita",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 51
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "1003 W Douglas Ave, Wichita, KS 67213",
+   "phone": "316-269-3770",
+   "alt_phone": null,
+   "cuisine": "Hamburger Restaurant",
+   "lat": 37.6838226,
+   "lng": -97.3520625,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=11818050767285989563&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJ64-0hV_huocRuzCd4Y4mAqQ",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 1,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 20,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: 11:00 AM – 8:00 PM",
+    "Tuesday: 11:00 AM – 8:00 PM",
+    "Wednesday: 11:00 AM – 8:00 PM",
+    "Thursday: 11:00 AM – 8:00 PM",
+    "Friday: 11:00 AM – 8:00 PM",
+    "Saturday: 11:00 AM – 8:00 PM",
+    "Sunday: Closed"
+   ],
+   "website": "https://tjsburgerhouse.shop/"
+  },
+  {
+   "id": "KS-080",
+   "name": "Ty's Diner",
+   "city": "Wichita",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 19
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "928 West 2nd St N, Wichita, KS 67203",
+   "phone": "316-263-1416",
+   "alt_phone": null,
+   "cuisine": "Diner",
+   "lat": 37.687987799999995,
+   "lng": -97.3516102,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=8966807857361950378&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJJfscL2DhuocRqpY98zyAcHw",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 2,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 14,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 14,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 14,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 14,
+      "minute": 30
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 14,
+      "minute": 30
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: Closed",
+    "Tuesday: 11:00 AM – 2:30 PM",
+    "Wednesday: 11:00 AM – 2:30 PM",
+    "Thursday: 11:00 AM – 2:30 PM",
+    "Friday: 11:00 AM – 2:30 PM",
+    "Saturday: 11:00 AM – 2:30 PM",
+    "Sunday: Closed"
+   ],
+   "website": "http://www.kansastravel.org/wichita/tysdiner.htm"
+  },
+  {
+   "id": "KS-081",
+   "name": "West Street Burgers",
+   "city": "Wichita",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 49
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "130 S West St, Wichita, KS 67213",
+   "phone": "316-943-9441",
+   "alt_phone": null,
+   "cuisine": "Hamburger Restaurant",
+   "lat": 37.682978,
+   "lng": -97.38909699999999,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=4626914082137108413&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJO7cEAyLhuocRve8I4NcZNkA",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 1,
+      "hour": 10,
+      "minute": 30
+     },
+     "close": {
+      "day": 1,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 10,
+      "minute": 30
+     },
+     "close": {
+      "day": 2,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 10,
+      "minute": 30
+     },
+     "close": {
+      "day": 3,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 10,
+      "minute": 30
+     },
+     "close": {
+      "day": 4,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 10,
+      "minute": 30
+     },
+     "close": {
+      "day": 5,
+      "hour": 20,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 10,
+      "minute": 30
+     },
+     "close": {
+      "day": 6,
+      "hour": 20,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: 10:30 AM – 8:00 PM",
+    "Tuesday: 10:30 AM – 8:00 PM",
+    "Wednesday: 10:30 AM – 8:00 PM",
+    "Thursday: 10:30 AM – 8:00 PM",
+    "Friday: 10:30 AM – 8:00 PM",
+    "Saturday: 10:30 AM – 8:00 PM",
+    "Sunday: Closed"
+   ],
+   "website": "https://weststreetburgers.shop/"
+  },
+  {
+   "id": "KS-082",
+   "name": "Guy & Mae's Tavern",
+   "city": "Williamsburg",
+   "sources": [
+    {
+     "label": "Hidden Kansas small-town video",
+     "rank": 3
+    }
+   ],
+   "prior_hours_note": "Kansas Sampler lists Wednesday-Saturday 11 am-9 pm, cash only. Older sources show different hours.",
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "119 W. William St., Williamsburg, KS 66095",
+   "phone": "785-746-8830",
+   "alt_phone": null,
+   "cuisine": "Barbecue",
+   "lat": 38.4785474,
+   "lng": -95.4679073,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=3733430459821501608&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJjT9_q4TLuIcRqKxI_zjPzzM",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 3,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 0,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 0,
+      "hour": 0,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: Closed",
+    "Tuesday: Closed",
+    "Wednesday: 11:00 AM – 9:00 PM",
+    "Thursday: 11:00 AM – 9:00 PM",
+    "Friday: 11:00 AM – 12:00 AM",
+    "Saturday: 11:00 AM – 12:00 AM",
+    "Sunday: Closed"
+   ],
+   "website": null
+  },
+  {
+   "id": "KS-083",
+   "name": "Burger Station",
+   "city": "Winfield",
+   "sources": [
+    {
+     "label": "Hidden Kansas burger video",
+     "rank": 3
+    }
+   ],
+   "prior_hours_note": "Carryout only according to prior lookup.",
+   "notes": "County directory calls the road 7th Street. Multiple other listings give 7th Avenue, retained here.",
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "113 E. 7th Ave., Winfield, KS 67156",
+   "phone": "620-221-9773",
+   "alt_phone": null,
+   "cuisine": "Burgers, carryout",
+   "lat": 37.242223599999996,
+   "lng": -96.99645760000001,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=2485759841299001601&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJGbJhMl17uocRAfGO0WcxfyI",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 1,
+      "hour": 10,
+      "minute": 30
+     },
+     "close": {
+      "day": 1,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 10,
+      "minute": 30
+     },
+     "close": {
+      "day": 2,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 10,
+      "minute": 30
+     },
+     "close": {
+      "day": 3,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 10,
+      "minute": 30
+     },
+     "close": {
+      "day": 4,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 10,
+      "minute": 30
+     },
+     "close": {
+      "day": 5,
+      "hour": 19,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 10,
+      "minute": 30
+     },
+     "close": {
+      "day": 6,
+      "hour": 19,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: 10:30 AM – 7:00 PM",
+    "Tuesday: 10:30 AM – 7:00 PM",
+    "Wednesday: 10:30 AM – 7:00 PM",
+    "Thursday: 10:30 AM – 7:00 PM",
+    "Friday: 10:30 AM – 7:00 PM",
+    "Saturday: 10:30 AM – 7:00 PM",
+    "Sunday: Closed"
+   ],
+   "website": "https://m.facebook.com/pages/Burger-Station/129959957059195"
+  },
+  {
+   "id": "KS-084",
+   "name": "The Winona Cafe",
+   "city": "Winona",
+   "sources": [
+    {
+     "label": "Kansas Burger Tour",
+     "rank": 6
+    }
+   ],
+   "prior_hours_note": null,
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "likely",
+   "match_note": null,
+   "address": "1383 US-40, Winona, KS 67764",
+   "phone": "785-846-2735",
+   "alt_phone": null,
+   "cuisine": "Cafe",
+   "lat": 39.0583351,
+   "lng": -101.2431865,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=10069999406087228719&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJh8TIqnHoCocRL005UBvTv4s",
+   "google_name": "The Cafe in Winona",
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 0,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 0,
+      "hour": 15,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 22,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 11,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 21,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: Closed",
+    "Tuesday: 11:00 AM – 9:00 PM",
+    "Wednesday: 11:00 AM – 9:00 PM",
+    "Thursday: 11:00 AM – 9:00 PM",
+    "Friday: 11:00 AM – 10:00 PM",
+    "Saturday: 11:00 AM – 9:00 PM",
+    "Sunday: 11:00 AM – 3:00 PM"
+   ],
+   "website": "https://thecafeinwinona.com/"
+  },
+  {
+   "id": "KS-085",
+   "name": "Carriage Crossing Restaurant & Bakery",
+   "city": "Yoder",
+   "sources": [
+    {
+     "label": "Hidden Kansas fried chicken video",
+     "rank": 10
+    },
+    {
+     "label": "Hidden Kansas small-town video",
+     "rank": 6
+    }
+   ],
+   "prior_hours_note": "Official/local listings: Monday-Saturday, closed Sunday and Thanksgiving. Closing time conflicts between 8 and 9 pm.",
+   "notes": null,
+   "checked": "2026-11-30",
+   "match": "confirmed",
+   "match_note": null,
+   "address": "10002 S. Yoder Rd., Yoder, KS 67585",
+   "phone": "620-465-3612",
+   "alt_phone": null,
+   "cuisine": "American homestyle, bakery",
+   "lat": 37.938694,
+   "lng": -97.86623379999999,
+   "location_precision": "google pin",
+   "maps_url": "https://maps.google.com/?cid=17521587003733425812&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+   "google_place_id": "ChIJzfQc4CXMpIcRlL6h6osuKfM",
+   "google_name": null,
+   "business_status": "OPERATIONAL",
+   "tz": "America/Chicago",
+   "hours": [
+    {
+     "open": {
+      "day": 1,
+      "hour": 6,
+      "minute": 0
+     },
+     "close": {
+      "day": 1,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 2,
+      "hour": 6,
+      "minute": 0
+     },
+     "close": {
+      "day": 2,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 3,
+      "hour": 6,
+      "minute": 0
+     },
+     "close": {
+      "day": 3,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 4,
+      "hour": 6,
+      "minute": 0
+     },
+     "close": {
+      "day": 4,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 5,
+      "hour": 6,
+      "minute": 0
+     },
+     "close": {
+      "day": 5,
+      "hour": 21,
+      "minute": 0
+     }
+    },
+    {
+     "open": {
+      "day": 6,
+      "hour": 6,
+      "minute": 0
+     },
+     "close": {
+      "day": 6,
+      "hour": 21,
+      "minute": 0
+     }
+    }
+   ],
+   "hours_text": [
+    "Monday: 6:00 AM – 9:00 PM",
+    "Tuesday: 6:00 AM – 9:00 PM",
+    "Wednesday: 6:00 AM – 9:00 PM",
+    "Thursday: 6:00 AM – 9:00 PM",
+    "Friday: 6:00 AM – 9:00 PM",
+    "Saturday: 6:00 AM – 9:00 PM",
+    "Sunday: Closed"
+   ],
+   "website": "http://www.carriagecrossingrestaurant.com/"
+  }
+ ]
+}

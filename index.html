@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Roadside Stops</title>
+<meta name="description" content="Saved Kansas restaurants: what's near, what's on the way, and whether it's open.">
+<meta name="theme-color" content="#1b4d8f">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@600;800&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="plate">
+    <h1>Roadside Stops</h1>
+    <p id="count">Saved Kansas places</p>
+  </div>
+  <nav class="tabs" role="tablist">
+    <button role="tab" id="tab-near" data-tab="near">Near me</button>
+    <button role="tab" id="tab-trip" data-tab="trip">On my way</button>
+    <button role="tab" id="tab-all" data-tab="all">All</button>
+  </nav>
+</header>
+
+<main>
+  <section id="view-near" class="view" hidden>
+    <div class="bar">
+      <button id="near-go" class="btn primary">Use my location</button>
+      <span id="near-msg" class="msg"></span>
+    </div>
+    <div id="near-list" class="list"></div>
+    <button id="near-more" class="btn wide" hidden>Show more</button>
+  </section>
+
+  <section id="view-trip" class="view" hidden>
+    <form id="trip-form" class="trip-form" autocomplete="off">
+      <label for="trip-to">Where are you headed?</label>
+      <div class="field-row">
+        <input id="trip-to" type="search" placeholder="Town or address" enterkeyhint="search">
+        <button class="btn primary" type="submit">Find</button>
+      </div>
+      <div id="trip-picks" class="picks"></div>
+    </form>
+    <div class="trip-opts">
+      <label for="trip-detour">Out of my way, at most</label>
+      <select id="trip-detour">
+        <option value="5">5 min</option>
+        <option value="10">10 min</option>
+        <option value="15">15 min</option>
+        <option value="20">20 min</option>
+        <option value="30">30 min</option>
+        <option value="45">45 min</option>
+        <option value="60">1 hour</option>
+      </select>
+      <label for="trip-leave">Leaving</label>
+      <input id="trip-leave" type="time">
+    </div>
+    <p id="trip-msg" class="msg"></p>
+    <div id="trip-list" class="list"></div>
+  </section>
+
+  <section id="view-all" class="view" hidden>
+    <div class="bar">
+      <input id="all-q" type="search" placeholder="Search name, town or food" aria-label="Search">
+    </div>
+    <div id="all-list" class="list"></div>
+  </section>
+
+  <label class="hide-been"><input id="hide-been" type="checkbox"> Hide places I've been</label>
+</main>
+
+<footer class="foot">
+  <p id="checked">Details checked from Google.</p>
+  <p>Hours change. Call ahead when it matters.</p>
+  <p class="backup">
+    <button id="backup-save" class="link">Save backup of "been there"</button>
+    <label class="link">Restore backup<input id="backup-load" type="file" accept="application/json,.json" hidden></label>
+  </p>
+  <p class="credit">Drive times by OSRM, place search by Photon, both using © OpenStreetMap contributors.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

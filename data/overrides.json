@@ -1,0 +1,104 @@
+{
+ "KS-016": {
+  "_source": "Bryan's research, 2026-11-30: 2nd Ave. Diner Facebook page and Google Search listing. Google's Places data still returns the previous tenant (BurgerCO) at this address.",
+  "match": "manual",
+  "match_note": null,
+  "address": "117 W. 2nd Ave., El Dorado, KS 67042",
+  "phone": "316-452-5600",
+  "alt_phone": null,
+  "cuisine": "Burgers, steaks",
+  "lat": 37.8197141,
+  "lng": -96.8505636,
+  "location_precision": "google pin",
+  "maps_url": "https://www.google.com/maps/search/?api=1&query=2nd+Ave.+Diner%2C+117+W+2nd+Ave%2C+El+Dorado%2C+KS+67042",
+  "google_place_id": null,
+  "google_name": null,
+  "business_status": "OPERATIONAL",
+  "hours": [
+   {
+    "open": {
+     "day": 1,
+     "hour": 11,
+     "minute": 0
+    },
+    "close": {
+     "day": 1,
+     "hour": 19,
+     "minute": 0
+    }
+   },
+   {
+    "open": {
+     "day": 2,
+     "hour": 11,
+     "minute": 0
+    },
+    "close": {
+     "day": 2,
+     "hour": 19,
+     "minute": 0
+    }
+   },
+   {
+    "open": {
+     "day": 3,
+     "hour": 11,
+     "minute": 0
+    },
+    "close": {
+     "day": 3,
+     "hour": 19,
+     "minute": 0
+    }
+   },
+   {
+    "open": {
+     "day": 4,
+     "hour": 11,
+     "minute": 0
+    },
+    "close": {
+     "day": 4,
+     "hour": 19,
+     "minute": 0
+    }
+   },
+   {
+    "open": {
+     "day": 5,
+     "hour": 11,
+     "minute": 0
+    },
+    "close": {
+     "day": 5,
+     "hour": 19,
+     "minute": 0
+    }
+   },
+   {
+    "open": {
+     "day": 6,
+     "hour": 11,
+     "minute": 0
+    },
+    "close": {
+     "day": 6,
+     "hour": 19,
+     "minute": 0
+    }
+   }
+  ],
+  "hours_text": [
+   "Monday: 11:00 AM – 7:00 PM",
+   "Tuesday: 11:00 AM – 7:00 PM",
+   "Wednesday: 11:00 AM – 7:00 PM",
+   "Thursday: 11:00 AM – 7:00 PM",
+   "Friday: 11:00 AM – 7:00 PM",
+   "Saturday: 11:00 AM – 7:00 PM",
+   "Sunday: Closed"
+  ],
+  "prior_hours_note": "Facebook lists Monday–Saturday 11 am–7 pm. Google Search shows Monday–Friday only, so Saturday is uncertain.",
+  "notes": "Opened early November 2026 in the former BurgerCo space.",
+  "website": null
+ }
+}

@@ -1,0 +1,95 @@
+/* VOICE everyday, used at a glance at a stop or before pulling out
+   IDEA a motorist-services sign: blue plate, white highway lettering, one clear answer per line
+   PICTURE the list itself; drive time big on the right like an exit's mileage
+   COLOUR service-sign blue ground for the header, white page, green/amber/red status
+   TYPE Overpass (highway-sign letterforms) for names and numbers + system sans for text
+   LAYOUT one column on a phone; header plate and tabs stick to the top; same column centred at 720px+ */
+:root{color-scheme:light dark;
+  --bg:light-dark(#ffffff,#0e1420);
+  --ink:light-dark(#141a22,#e9eef5);
+  --muted:light-dark(#566170,#9aa6b5);
+  --line:light-dark(#dfe4ea,#253142);
+  --sign:light-dark(#1b4d8f,#163f75);
+  --sign-ink:#ffffff;
+  --chip:light-dark(#eef3fa,#1a2536);
+  --open:light-dark(#12733a,#5fd08b);
+  --soon:light-dark(#9a5a00,#f0b54d);
+  --closed:light-dark(#b3261e,#ff8b82);
+  --been:light-dark(#6b4e00,#f3cf5c);
+  --been-bg:light-dark(#fff4cf,#3a3010)}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+h1,h3,.time b{font-family:Overpass,system-ui,sans-serif}
+button,input,select{font:inherit;color:inherit}
+[hidden]{display:none!important}
+
+.top{position:sticky;top:0;z-index:5;background:var(--sign);color:var(--sign-ink);padding:calc(env(safe-area-inset-top,0px) + 10px) max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.plate{max-width:720px;margin:0 auto;border:2px solid rgba(255,255,255,.92);border-radius:10px;padding:6px 12px 5px;display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.plate h1{margin:0;font-size:24px;font-weight:800;letter-spacing:-.01em;line-height:1.15}
+.plate p{margin:0;font-size:13px;opacity:.9;white-space:nowrap}
+.tabs{max-width:720px;margin:8px auto 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.tabs button{background:none;border:0;color:var(--sign-ink);padding:10px 4px 12px;font-weight:600;opacity:.78;border-bottom:3px solid transparent;cursor:pointer}
+.tabs button[aria-selected=true]{opacity:1;border-bottom-color:#ffffff}
+
+main,.foot{max-width:720px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.view{padding-top:14px}
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-bottom:6px}
+.bar input{flex:1 1 240px}
+.msg{color:var(--muted);font-size:14px}
+.msg.warn{color:var(--closed)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);font-weight:600;text-decoration:none;cursor:pointer;white-space:nowrap}
+.btn.primary{background:var(--sign);border-color:var(--sign);color:#fff}
+.btn.wide{width:100%;margin:8px 0 4px}
+.btn:active{transform:translateY(1px)}
+.btn:focus-visible,.tabs button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #f2c200;outline-offset:2px}
+input[type=search],input[type=time],select{min-height:44px;border:1.5px solid var(--line);border-radius:10px;padding:0 12px;background:var(--bg);font-size:16px}
+
+.list{display:grid}
+.card{padding:14px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px}
+.card.been{background:linear-gradient(90deg,var(--been-bg),transparent 70%);margin:0 -10px;padding-left:10px;padding-right:10px;border-radius:8px}
+.card h3{margin:0;font-size:19px;font-weight:800;line-height:1.2;letter-spacing:-.01em}
+.card .alias{color:var(--muted);font-size:13px}
+.card p{margin:0}
+.where{color:var(--muted);font-size:15px}
+.food{font-size:15px}
+.why{color:var(--muted);font-size:13px}
+.status{font-weight:600;font-size:15px}
+.status.open{color:var(--open)}
+.status.soon{color:var(--soon)}
+.status.closed{color:var(--closed)}
+.status.unknown{color:var(--muted)}
+.time{grid-column:2;grid-row:1 / span 3;text-align:right;white-space:nowrap}
+.time b{display:block;font-size:24px;font-weight:800;line-height:1.1}
+.time span{color:var(--muted);font-size:13px}
+.time .plus{color:var(--sign)}
+.main{grid-column:1;display:grid;gap:2px}
+.actions{grid-column:1 / -1;display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.actions .been-btn[aria-pressed=true]{background:var(--been-bg);border-color:var(--been);color:var(--been)}
+.phone-text{grid-column:1 / -1;color:var(--muted);font-size:13px}
+details{grid-column:1 / -1;margin-top:6px;font-size:14px}
+summary{cursor:pointer;color:var(--sign);font-weight:600;min-height:32px;display:flex;align-items:center}
+details ul{margin:4px 0 6px;padding-left:18px}
+details .note{color:var(--muted);margin:4px 0}
+.town{margin:18px 0 0;font:800 14px/1.2 Overpass,system-ui,sans-serif;color:var(--muted);text-transform:none;border-bottom:2px solid var(--sign);padding-bottom:4px}
+.empty{padding:28px 0;color:var(--muted)}
+
+.trip-form label,.trip-opts label{font-weight:600;font-size:15px}
+.field-row{display:flex;gap:8px;margin-top:6px}
+.field-row input{flex:1}
+.picks{display:grid;gap:6px;margin-top:8px}
+.pick{text-align:left;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--chip);cursor:pointer;min-height:44px}
+.pick small{display:block;color:var(--muted)}
+.trip-opts{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:12px 0 4px}
+.dest{margin:10px 0 0;font-size:15px}
+.dest b{font-family:Overpass,system-ui,sans-serif}
+
+.hide-been{display:flex;align-items:center;gap:8px;margin:18px 0 6px;color:var(--muted);font-size:14px;min-height:44px}
+.hide-been input{width:20px;height:20px}
+.foot{padding-top:10px;padding-bottom:calc(28px + env(safe-area-inset-bottom,0px));color:var(--muted);font-size:13px;border-top:1px solid var(--line);margin-top:8px}
+.foot p{margin:6px 0}
+.link{background:none;border:0;padding:6px 0;margin-right:16px;color:var(--sign);font-weight:600;cursor:pointer;font-size:14px}
+.credit{font-size:12px}
+@media (prefers-color-scheme:dark){.time .plus,.link,summary{color:#8cb6ff}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
