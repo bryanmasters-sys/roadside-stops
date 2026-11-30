@@ -113,6 +113,9 @@ def main():
                 "tz": "America/Chicago",
                 "hours": None,
                 "hours_text": None,
+                "rating": None,
+                "rating_count": None,
+                "summary": None,
             })
             places.append(rec)
             continue
@@ -160,6 +163,9 @@ def main():
             "hours": hours.get("periods") if hours else None,
             "hours_text": hours.get("weekdayDescriptions") if hours else None,
             "website": g.get("websiteUri"),
+            "rating": g.get("rating"),
+            "rating_count": g.get("userRatingCount"),
+            "summary": (g.get("editorialSummary") or {}).get("text"),
         })
         places.append(rec)
 

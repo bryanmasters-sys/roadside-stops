@@ -28,6 +28,9 @@ FIELDS = ",".join(
         "utcOffsetMinutes",
         "primaryTypeDisplayName",
         "websiteUri",
+        "rating",
+        "userRatingCount",
+        "editorialSummary",
     ]
 )
 # Rough box around Kansas, so results stay in-state.

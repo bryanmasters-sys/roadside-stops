@@ -151,15 +151,21 @@ function card(p, opt = {}) {
   ].filter(Boolean).map((n) => `<p class="note">${esc(n)}</p>`).join('')
     + (p.alt_phone ? `<p class="note">Other phone: <a href="${esc(telHref(p.alt_phone))}">${esc(p.alt_phone)}</a></p>` : '');
   const call = p.phone ? `<a class="btn" href="${esc(telHref(p.phone))}">Call ${esc(p.phone)}</a>` : '';
+  const rating = p.rating ? `<p class="rating"><b>★ ${p.rating.toFixed(1)}</b> <span>(${Number(p.rating_count || 0).toLocaleString()} Google reviews)</span></p>` : '';
+  const about = p.summary ? `<p class="about">${esc(p.summary)}</p>` : '';
+  const site = p.website && /^https:\/\//.test(p.website)
+    ? `<a href="${esc(p.website)}">${/facebook\.com/.test(p.website) ? 'Facebook' : 'Website'}</a>` : '';
+  const menu = 'https://www.google.com/search?q=' + encodeURIComponent(`${p.name} ${p.city} KS menu`);
+  const links = `<p class="links"><a href="${esc(menu)}">Menu</a>${site}<a href="${esc(p.maps_url)}">Reviews &amp; photos</a></p>`;
   const stop = opt.dest ? `<a class="btn primary" href="${esc(addStop(p, opt.dest))}">Add as stop</a>` : `<a class="btn primary" href="${esc(directionsTo(p))}">Go</a>`;
   return `<article class="card${been ? ' been' : ''}">
     <div class="main">
       <h3>${esc(p.name)}</h3>${alias}
       <p class="where">${esc(where)}</p>
-      <p class="food">${esc(p.cuisine)}</p>
+      <p class="food">${esc(p.cuisine)}</p>${rating}${about}
       <p class="status ${st.state}">${esc(st.text)}</p>
       <p class="why">${esc(why(p))}</p>
-    </div>${time}
+    </div>${time}${links}
     <div class="actions">${stop}${call}<a class="btn" href="${esc(p.maps_url)}">Maps</a>
       <button class="btn been-btn" data-been="${esc(p.id)}" aria-pressed="${been ? 'true' : 'false'}">${been ? '✓ Been there' : 'Been there'}</button></div>
     <details><summary>Hours and notes</summary>${hours}${notes}<p class="note">Checked ${esc(p.checked)}.</p></details>

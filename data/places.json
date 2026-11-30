@@ -123,7 +123,10 @@
     "Saturday: 11:00 AM – 9:00 PM",
     "Sunday: 11:00 AM – 2:00 PM"
    ],
-   "website": null
+   "website": null,
+   "rating": 4.5,
+   "rating_count": 308,
+   "summary": null
   },
   {
    "id": "KS-002",
@@ -223,7 +226,10 @@
     "Saturday: 11:00 AM – 7:00 PM",
     "Sunday: Closed"
    ],
-   "website": "https://www.bignsmallsbbq.com/"
+   "website": "https://www.bignsmallsbbq.com/",
+   "rating": 4.8,
+   "rating_count": 161,
+   "summary": null
   },
   {
    "id": "KS-003",
@@ -335,7 +341,10 @@
     "Saturday: 7:00 AM – 7:00 PM",
     "Sunday: 8:00 AM – 3:00 PM"
    ],
-   "website": "https://www.facebook.com/getyourfixon166/"
+   "website": "https://www.facebook.com/getyourfixon166/",
+   "rating": 4.7,
+   "rating_count": 539,
+   "summary": null
   },
   {
    "id": "KS-004",
@@ -411,7 +420,10 @@
     "Saturday: 5:00 – 9:00 PM",
     "Sunday: Closed"
    ],
-   "website": "https://www.renaissancecafeassaria.com/"
+   "website": "https://www.renaissancecafeassaria.com/",
+   "rating": 4.7,
+   "rating_count": 264,
+   "summary": null
   },
   {
    "id": "KS-005",
@@ -571,7 +583,10 @@
     "Saturday: 11:00 AM – 2:00 PM, 5:00 PM – 2:00 AM",
     "Sunday: Closed"
    ],
-   "website": "http://www.facebook.com/atwoodlegends"
+   "website": "http://www.facebook.com/atwoodlegends",
+   "rating": 4.7,
+   "rating_count": 120,
+   "summary": null
   },
   {
    "id": "KS-006",
@@ -695,7 +710,10 @@
     "Saturday: 6:00 AM – 11:00 PM",
     "Sunday: 7:00 AM – 10:00 PM"
    ],
-   "website": null
+   "website": null,
+   "rating": 4.6,
+   "rating_count": 11,
+   "summary": null
   },
   {
    "id": "KS-007",
@@ -795,7 +813,10 @@
     "Saturday: 5:00 – 10:00 PM",
     "Sunday: Closed"
    ],
-   "website": null
+   "website": null,
+   "rating": 4.5,
+   "rating_count": 459,
+   "summary": null
   },
   {
    "id": "KS-008",
@@ -871,7 +892,10 @@
     "Saturday: 4:00 – 8:00 PM",
     "Sunday: 11:00 AM – 4:00 PM"
    ],
-   "website": null
+   "website": null,
+   "rating": 4.4,
+   "rating_count": 188,
+   "summary": null
   },
   {
    "id": "KS-009",
@@ -971,7 +995,10 @@
     "Saturday: 6:30 AM – 2:00 PM",
     "Sunday: Closed"
    ],
-   "website": null
+   "website": null,
+   "rating": 4,
+   "rating_count": 4,
+   "summary": null
   },
   {
    "id": "KS-010",
@@ -1071,7 +1098,10 @@
     "Saturday: 10:00 AM – 9:00 PM",
     "Sunday: Closed"
    ],
-   "website": null
+   "website": null,
+   "rating": 4.7,
+   "rating_count": 219,
+   "summary": null
   },
   {
    "id": "KS-011",
@@ -1183,7 +1213,10 @@
     "Saturday: 11:00 AM – 8:00 PM",
     "Sunday: Closed"
    ],
-   "website": "http://www.grandcentralhotel.com/"
+   "website": "http://www.grandcentralhotel.com/",
+   "rating": 4.3,
+   "rating_count": 289,
+   "summary": "Hotel steeped in history offering sophisticated rooms named after local ranchers of the past."
   },
   {
    "id": "KS-012",
@@ -1295,7 +1328,10 @@
     "Saturday: 11:00 AM – 9:00 PM",
     "Sunday: 11:00 AM – 3:00 PM"
    ],
-   "website": "http://www.hayshouse.com/"
+   "website": "http://www.hayshouse.com/",
+   "rating": 4.2,
+   "rating_count": 939,
+   "summary": null
   },
   {
    "id": "KS-013",
@@ -1407,7 +1443,10 @@
     "Saturday: 11:00 AM – 2:00 PM",
     "Sunday: Closed"
    ],
-   "website": "https://komaps.top/business/dearing-drive-in-dd1ywz"
+   "website": "https://komaps.top/business/dearing-drive-in-dd1ywz",
+   "rating": 4.4,
+   "rating_count": 190,
+   "summary": null
   },
   {
    "id": "KS-014",
@@ -1519,7 +1558,10 @@
     "Saturday: 11:00 AM – 9:00 PM",
     "Sunday: 11:00 AM – 9:00 PM"
    ],
-   "website": "https://m.facebook.com/frigidcremedighton/"
+   "website": "https://m.facebook.com/frigidcremedighton/",
+   "rating": 4.5,
+   "rating_count": 78,
+   "summary": null
   },
   {
    "id": "KS-015",
@@ -1631,7 +1673,10 @@
     "Saturday: 11:00 AM – 7:00 PM",
     "Sunday: Closed"
    ],
-   "website": null
+   "website": null,
+   "rating": 4.9,
+   "rating_count": 215,
+   "summary": null
   },
   {
    "id": "KS-016",
@@ -1743,7 +1788,10 @@
     "Saturday: 11:00 AM – 7:00 PM",
     "Sunday: Closed"
    ],
-   "website": null
+   "website": null,
+   "rating": null,
+   "rating_count": null,
+   "summary": null
   },
   {
    "id": "KS-017",
@@ -1855,7 +1903,10 @@
     "Saturday: 10:30 AM – 2:30 PM",
     "Sunday: Closed"
    ],
-   "website": null
+   "website": null,
+   "rating": 4.8,
+   "rating_count": 913,
+   "summary": null
   },
   {
    "id": "KS-018",
@@ -1959,7 +2010,10 @@
     "Saturday: 11:00 AM – 8:00 PM",
     "Sunday: Closed"
    ],
-   "website": "http://www.lomardrivein.com/"
+   "website": "http://www.lomardrivein.com/",
+   "rating": 4.8,
+   "rating_count": 362,
+   "summary": null
   },
   {
    "id": "KS-019",
@@ -2059,7 +2113,10 @@
     "Saturday: 8:00 AM – 8:00 PM",
     "Sunday: Closed"
    ],
-   "website": null
+   "website": null,
+   "rating": 4.5,
+   "rating_count": 567,
+   "summary": null
   },
   {
    "id": "KS-020",
@@ -2183,7 +2240,10 @@
     "Saturday: 7:00 AM – 8:00 PM",
     "Sunday: 7:00 AM – 2:00 PM"
    ],
-   "website": "http://www.nugrille.biz/"
+   "website": "http://www.nugrille.biz/",
+   "rating": 4.5,
+   "rating_count": 1087,
+   "summary": null
   },
   {
    "id": "KS-021",
@@ -2283,7 +2343,10 @@
     "Saturday: 4:00 – 10:00 PM",
     "Sunday: Closed"
    ],
-   "website": "http://www.bartosidlehour.com/"
+   "website": "http://www.bartosidlehour.com/",
+   "rating": 4.4,
+   "rating_count": 509,
+   "summary": null
   },
   {
    "id": "KS-022",
@@ -2395,7 +2458,10 @@
     "Saturday: 11:00 AM – 2:00 AM",
     "Sunday: Closed"
    ],
-   "website": "https://www.facebook.com/ShootersNeighborhoodGrillandBar/"
+   "website": "https://www.facebook.com/ShootersNeighborhoodGrillandBar/",
+   "rating": 4.6,
+   "rating_count": 237,
+   "summary": null
   },
   {
    "id": "KS-023",
@@ -2483,7 +2549,10 @@
     "Saturday: 11:00 AM – 4:00 PM",
     "Sunday: 11:00 AM – 4:00 PM"
    ],
-   "website": "http://www.carsontheroute.com/"
+   "website": "http://www.carsontheroute.com/",
+   "rating": 4.7,
+   "rating_count": 1155,
+   "summary": null
   },
   {
    "id": "KS-024",
@@ -2595,7 +2664,10 @@
     "Saturday: 6:00 AM – 2:30 PM",
     "Sunday: Closed"
    ],
-   "website": "http://www.dutchcountrycafe.com/"
+   "website": "http://www.dutchcountrycafe.com/",
+   "rating": 4.8,
+   "rating_count": 1303,
+   "summary": null
   },
   {
    "id": "KS-025",
@@ -2695,7 +2767,10 @@
     "Saturday: 4:00 – 9:00 PM",
     "Sunday: 11:00 AM – 8:00 PM"
    ],
-   "website": "http://www.chickenanniesgirard.com/"
+   "website": "http://www.chickenanniesgirard.com/",
+   "rating": 4.6,
+   "rating_count": 424,
+   "summary": null
   },
   {
    "id": "KS-026",
@@ -2807,7 +2882,10 @@
     "Saturday: 11:00 AM – 8:00 PM",
     "Sunday: Closed"
    ],
-   "website": "https://www.facebook.com/CrazyRsBarAndGrill"
+   "website": "https://www.facebook.com/CrazyRsBarAndGrill",
+   "rating": 4.3,
+   "rating_count": 543,
+   "summary": "Homey bar & eatery providing burgers, steaks & other homestyle staples in a folksy atmosphere."
   },
   {
    "id": "KS-027",
@@ -2919,7 +2997,10 @@
     "Saturday: 11:00 AM – 9:00 PM",
     "Sunday: Closed"
    ],
-   "website": null
+   "website": null,
+   "rating": 4.5,
+   "rating_count": 191,
+   "summary": null
   },
   {
    "id": "KS-028",
@@ -3019,7 +3100,10 @@
     "Saturday: Closed",
     "Sunday: Closed"
    ],
-   "website": null
+   "website": null,
+   "rating": 4.5,
+   "rating_count": 614,
+   "summary": null
   },
   {
    "id": "KS-029",
@@ -3131,7 +3215,10 @@
     "Saturday: 11:00 AM – 8:00 PM",
     "Sunday: Closed"
    ],
-   "website": "https://jdschicken.net/"
+   "website": "https://jdschicken.net/",
+   "rating": 4.4,
+   "rating_count": 486,
+   "summary": null
   },
   {
    "id": "KS-030",
@@ -3255,7 +3342,10 @@
     "Saturday: 11:00 AM – 10:00 PM",
     "Sunday: 11:00 AM – 10:00 PM"
    ],
-   "website": "https://www.thirstysgrillandpub.com/"
+   "website": "https://www.thirstysgrillandpub.com/",
+   "rating": 4.5,
+   "rating_count": 1529,
+   "summary": "American eats & a selection of beer offered in easygoing, sizable surrounds with a tiki bar."
   },
   {
    "id": "KS-031",
@@ -3379,7 +3469,10 @@
     "Saturday: 10:30 AM – 9:00 PM",
     "Sunday: 10:30 AM – 9:00 PM"
    ],
-   "website": "http://bionic-burger.com/"
+   "website": "http://bionic-burger.com/",
+   "rating": 4.2,
+   "rating_count": 1100,
+   "summary": "Low-key fast-food joint offering a variety of burgers, plus fries, onion rings & shakes."
   },
   {
    "id": "KS-032",
@@ -3491,7 +3584,10 @@
     "Saturday: 7:00 AM – 12:00 AM",
     "Sunday: Closed"
    ],
-   "website": null
+   "website": null,
+   "rating": 4.6,
+   "rating_count": 135,
+   "summary": null
   },
   {
    "id": "KS-033",
@@ -3615,7 +3711,10 @@
     "Saturday: 10:00 AM – 9:00 PM",
     "Sunday: 10:00 AM – 9:00 PM"
    ],
-   "website": null
+   "website": null,
+   "rating": 4.7,
+   "rating_count": 918,
+   "summary": null
   },
   {
    "id": "KS-034",
@@ -3727,7 +3826,10 @@
     "Saturday: 10:45 AM – 4:00 PM",
     "Sunday: Closed"
    ],
-   "website": "https://rbdrivein.com/?utm_source=google"
+   "website": "https://rbdrivein.com/?utm_source=google",
+   "rating": 4.6,
+   "rating_count": 1529,
+   "summary": "Old-fashioned, family-owned drive-in known for jumbo burgers & handcut fries, plus shakes & malts."
   },
   {
    "id": "KS-035",
@@ -3831,7 +3933,10 @@
     "Saturday: Closed",
     "Sunday: Closed"
    ],
-   "website": null
+   "website": null,
+   "rating": 4.6,
+   "rating_count": 581,
+   "summary": null
   },
   {
    "id": "KS-036",
@@ -3943,7 +4048,10 @@
     "Saturday: 7:00 AM – 2:00 PM",
     "Sunday: Closed"
    ],
-   "website": null
+   "website": null,
+   "rating": 4.7,
+   "rating_count": 100,
+   "summary": null
   },
   {
    "id": "KS-037",
@@ -4055,7 +4163,10 @@
     "Saturday: Closed",
     "Sunday: 4:00 – 8:00 PM"
    ],
-   "website": "http://whollycowmarket.com/"
+   "website": "http://whollycowmarket.com/",
+   "rating": 4.9,
+   "rating_count": 53,
+   "summary": null
   },
   {
    "id": "KS-038",
@@ -4155,7 +4266,10 @@
     "Saturday: 11:00 AM – 9:00 PM",
     "Sunday: Closed"
    ],
-   "website": null
+   "website": null,
+   "rating": 4.9,
+   "rating_count": 8,
+   "summary": null
   },
   {
    "id": "KS-039",
@@ -4267,7 +4381,10 @@
     "Saturday: 12:00 PM – 2:00 AM",
     "Sunday: 12:00 – 10:00 PM"
    ],
-   "website": null
+   "website": null,
+   "rating": 4.7,
+   "rating_count": 32,
+   "summary": null
   },
   {
    "id": "KS-040",
@@ -4391,7 +4508,10 @@
     "Saturday: 10:30 AM – 12:00 AM",
     "Sunday: 10:00 AM – 8:00 PM"
    ],
-   "website": "https://www.facebook.com/sonnystavernliebenthalks?mibextid=JRoKGi"
+   "website": "https://www.facebook.com/sonnystavernliebenthalks?mibextid=JRoKGi",
+   "rating": 4.6,
+   "rating_count": 118,
+   "summary": null
   },
   {
    "id": "KS-041",
@@ -4491,7 +4611,10 @@
     "Saturday: 9:00 AM – 5:00 PM",
     "Sunday: Closed"
    ],
-   "website": "https://www.brantsmarket.com/"
+   "website": "https://www.brantsmarket.com/",
+   "rating": 4.8,
+   "rating_count": 102,
+   "summary": null
   },
   {
    "id": "KS-042",
@@ -4603,7 +4726,10 @@
     "Saturday: 11:00 AM – 2:00 PM",
     "Sunday: Closed"
    ],
-   "website": null
+   "website": null,
+   "rating": 4.5,
+   "rating_count": 262,
+   "summary": null
   },
   {
    "id": "KS-043",
@@ -4719,7 +4845,10 @@
     "Saturday: 11:00 AM – 8:00 PM",
     "Sunday: Closed"
    ],
-   "website": "https://bobsdriveinks.com/"
+   "website": "https://bobsdriveinks.com/",
+   "rating": 4.2,
+   "rating_count": 403,
+   "summary": null
   },
   {
    "id": "KS-044",
@@ -4831,7 +4960,10 @@
     "Saturday: 10:30 AM – 8:00 PM",
     "Sunday: Closed"
    ],
-   "website": null
+   "website": null,
+   "rating": 5,
+   "rating_count": 27,
+   "summary": null
   },
   {
    "id": "KS-045",
@@ -4931,7 +5063,10 @@
     "Saturday: Closed",
     "Sunday: Closed"
    ],
-   "website": "https://www.facebook.com/chancysgrill/"
+   "website": "https://www.facebook.com/chancysgrill/",
+   "rating": 4.7,
+   "rating_count": 435,
+   "summary": null
   },
   {
    "id": "KS-046",
@@ -5019,7 +5154,10 @@
     "Saturday: 4:00 – 8:00 PM",
     "Sunday: 11:00 AM – 6:00 PM"
    ],
-   "website": "https://gebhardts-dinners.edan.io/"
+   "website": "https://gebhardts-dinners.edan.io/",
+   "rating": 4.6,
+   "rating_count": 402,
+   "summary": null
   },
   {
    "id": "KS-047",
@@ -5119,7 +5257,10 @@
     "Saturday: Closed",
     "Sunday: Closed"
    ],
-   "website": "http://www.kansastravel.org/beefburgerbobs.htm"
+   "website": "http://www.kansastravel.org/beefburgerbobs.htm",
+   "rating": 4.6,
+   "rating_count": 258,
+   "summary": null
   },
   {
    "id": "KS-048",
@@ -5231,7 +5372,10 @@
     "Saturday: 11:00 AM – 2:00 AM",
     "Sunday: Closed"
    ],
-   "website": "http://louiesbargrill.com/"
+   "website": "http://louiesbargrill.com/",
+   "rating": 4.7,
+   "rating_count": 171,
+   "summary": null
   },
   {
    "id": "KS-049",
@@ -5355,7 +5499,10 @@
     "Saturday: 6:00 AM – 8:30 PM",
     "Sunday: 7:00 AM – 2:00 PM"
    ],
-   "website": "https://www.facebook.com/TC-103750528936421/"
+   "website": "https://www.facebook.com/TC-103750528936421/",
+   "rating": 4.2,
+   "rating_count": 549,
+   "summary": "Homey chain eatery serving breakfast all day & other American comfort fare in a casual space."
   },
   {
    "id": "KS-050",
@@ -5386,7 +5533,10 @@
    "tz": "America/Chicago",
    "hours": null,
    "hours_text": null,
-   "website": null
+   "website": null,
+   "rating": 5,
+   "rating_count": 1,
+   "summary": null
   },
   {
    "id": "KS-051",
@@ -5474,7 +5624,10 @@
     "Saturday: 11:00 AM – 8:00 PM",
     "Sunday: Closed"
    ],
-   "website": null
+   "website": null,
+   "rating": 4.6,
+   "rating_count": 735,
+   "summary": null
   },
   {
    "id": "KS-052",
@@ -5586,7 +5739,10 @@
     "Saturday: 11:00 AM – 7:00 PM",
     "Sunday: Closed"
    ],
-   "website": "https://grandstandburgers.com/"
+   "website": "https://grandstandburgers.com/",
+   "rating": 4.4,
+   "rating_count": 2173,
+   "summary": "Tiny, vintage-style pit stop with quick-serve burgers, fries & shakes plus picnic seating."
   },
   {
    "id": "KS-053",
@@ -5690,7 +5846,10 @@
     "Saturday: 11:00 AM – 7:00 PM",
     "Sunday: Closed"
    ],
-   "website": "https://www.facebook.com/Boudreux-Burger-Barn-172450769489260/"
+   "website": "https://www.facebook.com/Boudreux-Burger-Barn-172450769489260/",
+   "rating": 4.8,
+   "rating_count": 1169,
+   "summary": null
   },
   {
    "id": "KS-054",
@@ -5802,7 +5961,10 @@
     "Saturday: 11:00 AM – 2:00 AM",
     "Sunday: Closed"
    ],
-   "website": "https://www.facebook.com/5th-Street-Bar-Grill-254355563051/?__tn__=%2Cd%2CP-R&eid=ARDMaIAAmZ6qvkdHMCLvKZHJV8cfpxM0G_l4948_JqbO7omhjeG_fzAQ1LrcbUhxcZT4bQjKOYLnTlBV"
+   "website": "https://www.facebook.com/5th-Street-Bar-Grill-254355563051/?__tn__=%2Cd%2CP-R&eid=ARDMaIAAmZ6qvkdHMCLvKZHJV8cfpxM0G_l4948_JqbO7omhjeG_fzAQ1LrcbUhxcZT4bQjKOYLnTlBV",
+   "rating": 4.3,
+   "rating_count": 431,
+   "summary": null
   },
   {
    "id": "KS-055",
@@ -5914,7 +6076,10 @@
     "Saturday: 5:00 AM – 1:00 PM",
     "Sunday: Closed"
    ],
-   "website": "https://findbz.me/bob-s-grill"
+   "website": "https://findbz.me/bob-s-grill",
+   "rating": 4.8,
+   "rating_count": 624,
+   "summary": null
   },
   {
    "id": "KS-056",
@@ -6026,7 +6191,10 @@
     "Saturday: 4:00 – 8:00 PM",
     "Sunday: 11:00 AM – 8:00 PM"
    ],
-   "website": "http://www.chickenanniesoriginal.com"
+   "website": "http://www.chickenanniesoriginal.com",
+   "rating": 4.4,
+   "rating_count": 722,
+   "summary": "Chicken shack, dating back to 1934, serving hearty dinners with all the trimmings plus mixed drinks."
   },
   {
    "id": "KS-057",
@@ -6138,7 +6306,10 @@
     "Saturday: 4:00 – 8:00 PM",
     "Sunday: 11:00 AM – 8:00 PM"
    ],
-   "website": "https://www.chickenmarys1942.com/"
+   "website": "https://www.chickenmarys1942.com/",
+   "rating": 4.4,
+   "rating_count": 1241,
+   "summary": "Unpretentious kitchen serving up traditional fried chicken & other American eats with classic sides."
   },
   {
    "id": "KS-058",
@@ -6250,7 +6421,10 @@
     "Saturday: 4:00 – 9:00 PM",
     "Sunday: 11:00 AM – 8:00 PM"
    ],
-   "website": "https://www.pichlerschickenannies.com/menu/"
+   "website": "https://www.pichlerschickenannies.com/menu/",
+   "rating": 4.5,
+   "rating_count": 1097,
+   "summary": null
   },
   {
    "id": "KS-059",
@@ -6362,7 +6536,10 @@
     "Saturday: 8:00 AM – 2:00 PM",
     "Sunday: 8:00 AM – 1:30 PM"
    ],
-   "website": null
+   "website": null,
+   "rating": 4.3,
+   "rating_count": 195,
+   "summary": null
   },
   {
    "id": "KS-060",
@@ -6462,7 +6639,10 @@
     "Saturday: 11:00 AM – 11:00 PM",
     "Sunday: 11:00 AM – 9:00 PM"
    ],
-   "website": "https://www.thehandlebartavern.com/"
+   "website": "https://www.thehandlebartavern.com/",
+   "rating": 4.9,
+   "rating_count": 429,
+   "summary": null
   },
   {
    "id": "KS-061",
@@ -6586,7 +6766,10 @@
     "Saturday: 11:00 AM – 7:00 PM",
     "Sunday: 11:00 AM – 6:00 PM"
    ],
-   "website": "http://www.cookeesdrivein.com/"
+   "website": "http://www.cookeesdrivein.com/",
+   "rating": 4.3,
+   "rating_count": 534,
+   "summary": null
   },
   {
    "id": "KS-062",
@@ -6698,7 +6881,10 @@
     "Saturday: 11:00 AM – 8:00 PM",
     "Sunday: Closed"
    ],
-   "website": "https://afes.io/louis-rose-hill-cafe"
+   "website": "https://afes.io/louis-rose-hill-cafe",
+   "rating": 4.7,
+   "rating_count": 529,
+   "summary": null
   },
   {
    "id": "KS-063",
@@ -6822,7 +7008,10 @@
     "Saturday: 10:00 AM – 9:00 PM",
     "Sunday: 11:00 AM – 8:00 PM"
    ],
-   "website": "https://www.cozyburger.com/"
+   "website": "https://www.cozyburger.com/",
+   "rating": 4.7,
+   "rating_count": 3280,
+   "summary": "Storied nook with counter stools & sidewalk picnic tables doling out small burgers by the sack."
   },
   {
    "id": "KS-064",
@@ -6938,7 +7127,10 @@
     "Saturday: 11:00 AM – 8:00 PM",
     "Sunday: Closed"
    ],
-   "website": "http://kansastravel.org/jiffyburger.htm"
+   "website": "http://kansastravel.org/jiffyburger.htm",
+   "rating": 4.7,
+   "rating_count": 871,
+   "summary": null
   },
   {
    "id": "KS-065",
@@ -6990,7 +7182,10 @@
     "Saturday: Closed",
     "Sunday: 11:00 AM – 2:00 PM"
    ],
-   "website": "https://www.heartoftheflinthills.com/business-directory-2/chef-stan's-place"
+   "website": "https://www.heartoftheflinthills.com/business-directory-2/chef-stan's-place",
+   "rating": 5,
+   "rating_count": 21,
+   "summary": null
   },
   {
    "id": "KS-066",
@@ -7186,7 +7381,10 @@
     "Saturday: 11:00 AM – 2:00 PM, 4:00 – 9:00 PM",
     "Sunday: 11:00 AM – 2:00 PM"
    ],
-   "website": "https://blackbisonpub.store/"
+   "website": "https://blackbisonpub.store/",
+   "rating": 4.6,
+   "rating_count": 480,
+   "summary": null
   },
   {
    "id": "KS-067",
@@ -7322,7 +7520,10 @@
     "Saturday: 11:00 AM – 2:00 PM, 5:00 – 10:00 PM",
     "Sunday: Closed"
    ],
-   "website": null
+   "website": null,
+   "rating": 4.4,
+   "rating_count": 427,
+   "summary": null
   },
   {
    "id": "KS-068",
@@ -7422,7 +7623,10 @@
     "Saturday: 8:30 AM – 3:00 PM",
     "Sunday: Closed"
    ],
-   "website": "http://mama-cs-grocery.edan.io/"
+   "website": "http://mama-cs-grocery.edan.io/",
+   "rating": 4.7,
+   "rating_count": 139,
+   "summary": null
   },
   {
    "id": "KS-069",
@@ -7534,7 +7738,10 @@
     "Saturday: 11:00 AM – 8:00 PM",
     "Sunday: Closed"
    ],
-   "website": "https://m.facebook.com/Bobos-Drive-In-269473363065750/"
+   "website": "https://m.facebook.com/Bobos-Drive-In-269473363065750/",
+   "rating": 4.5,
+   "rating_count": 2321,
+   "summary": "Vintage diner & drive-in serving burgers & hot dogs with all the trimmings plus apple pie."
   },
   {
    "id": "KS-070",
@@ -7634,7 +7841,10 @@
     "Saturday: Closed",
     "Sunday: Closed"
    ],
-   "website": "https://prizepackage.shop/"
+   "website": "https://prizepackage.shop/",
+   "rating": 4.6,
+   "rating_count": 1197,
+   "summary": null
   },
   {
    "id": "KS-071",
@@ -7734,7 +7944,10 @@
     "Saturday: 11:00 AM – 9:00 PM",
     "Sunday: Closed"
    ],
-   "website": "http://www.biglarrysburgers.com/"
+   "website": "http://www.biglarrysburgers.com/",
+   "rating": 4.6,
+   "rating_count": 1469,
+   "summary": null
   },
   {
    "id": "KS-072",
@@ -7834,7 +8047,10 @@
     "Saturday: 11:00 AM – 9:30 PM",
     "Sunday: Closed"
    ],
-   "website": null
+   "website": null,
+   "rating": 4.7,
+   "rating_count": 159,
+   "summary": null
   },
   {
    "id": "KS-073",
@@ -7863,7 +8079,10 @@
    "google_name": null,
    "tz": "America/Chicago",
    "hours": null,
-   "hours_text": null
+   "hours_text": null,
+   "rating": null,
+   "rating_count": null,
+   "summary": null
   },
   {
    "id": "KS-074",
@@ -7975,7 +8194,10 @@
     "Saturday: 11:00 AM – 10:00 PM",
     "Sunday: Closed"
    ],
-   "website": "https://blackbirdburgers.com/"
+   "website": "https://blackbirdburgers.com/",
+   "rating": 4.6,
+   "rating_count": 169,
+   "summary": null
   },
   {
    "id": "KS-075",
@@ -8099,7 +8321,10 @@
     "Saturday: 11:00 AM – 8:45 PM",
     "Sunday: 11:00 AM – 2:45 PM"
    ],
-   "website": "https://www.burgercentralwichita.com/"
+   "website": "https://www.burgercentralwichita.com/",
+   "rating": 4.4,
+   "rating_count": 703,
+   "summary": null
   },
   {
    "id": "KS-076",
@@ -8199,7 +8424,10 @@
     "Saturday: 11:00 AM – 2:00 PM",
     "Sunday: Closed"
    ],
-   "website": null
+   "website": null,
+   "rating": 4.8,
+   "rating_count": 659,
+   "summary": null
   },
   {
    "id": "KS-077",
@@ -8299,7 +8527,10 @@
     "Saturday: 5:00 – 8:00 PM",
     "Sunday: Closed"
    ],
-   "website": "https://sites.google.com/view/sport-burger-drive-in/?fs=e&s=cl"
+   "website": "https://sites.google.com/view/sport-burger-drive-in/?fs=e&s=cl",
+   "rating": 4.8,
+   "rating_count": 668,
+   "summary": null
   },
   {
    "id": "KS-078",
@@ -8399,7 +8630,10 @@
     "Saturday: 11:00 AM – 7:00 PM",
     "Sunday: Closed"
    ],
-   "website": null
+   "website": null,
+   "rating": 4.5,
+   "rating_count": 236,
+   "summary": null
   },
   {
    "id": "KS-079",
@@ -8511,7 +8745,10 @@
     "Saturday: 11:00 AM – 8:00 PM",
     "Sunday: Closed"
    ],
-   "website": "https://tjsburgerhouse.shop/"
+   "website": "https://tjsburgerhouse.shop/",
+   "rating": 4.3,
+   "rating_count": 2418,
+   "summary": "Patty melts, onion rings & other American classics served in an old-school diner with booth seating."
   },
   {
    "id": "KS-080",
@@ -8611,7 +8848,10 @@
     "Saturday: 11:00 AM – 2:30 PM",
     "Sunday: Closed"
    ],
-   "website": "http://www.kansastravel.org/wichita/tysdiner.htm"
+   "website": "http://www.kansastravel.org/wichita/tysdiner.htm",
+   "rating": 4.8,
+   "rating_count": 811,
+   "summary": null
   },
   {
    "id": "KS-081",
@@ -8723,7 +8963,10 @@
     "Saturday: 10:30 AM – 8:00 PM",
     "Sunday: Closed"
    ],
-   "website": "https://weststreetburgers.shop/"
+   "website": "https://weststreetburgers.shop/",
+   "rating": 4.6,
+   "rating_count": 1543,
+   "summary": null
   },
   {
    "id": "KS-082",
@@ -8811,7 +9054,10 @@
     "Saturday: 11:00 AM – 12:00 AM",
     "Sunday: Closed"
    ],
-   "website": null
+   "website": null,
+   "rating": 4.7,
+   "rating_count": 816,
+   "summary": "Relaxed, no-nonsense smokehouse serving barbecued ribs, sandwiches & classic side dishes."
   },
   {
    "id": "KS-083",
@@ -8923,7 +9169,10 @@
     "Saturday: 10:30 AM – 7:00 PM",
     "Sunday: Closed"
    ],
-   "website": "https://m.facebook.com/pages/Burger-Station/129959957059195"
+   "website": "https://m.facebook.com/pages/Burger-Station/129959957059195",
+   "rating": 4.6,
+   "rating_count": 557,
+   "summary": null
   },
   {
    "id": "KS-084",
@@ -9035,7 +9284,10 @@
     "Saturday: 11:00 AM – 9:00 PM",
     "Sunday: 11:00 AM – 3:00 PM"
    ],
-   "website": "https://thecafeinwinona.com/"
+   "website": "https://thecafeinwinona.com/",
+   "rating": 4.9,
+   "rating_count": 288,
+   "summary": null
   },
   {
    "id": "KS-085",
@@ -9151,7 +9403,10 @@
     "Saturday: 6:00 AM – 9:00 PM",
     "Sunday: Closed"
    ],
-   "website": "http://www.carriagecrossingrestaurant.com/"
+   "website": "http://www.carriagecrossingrestaurant.com/",
+   "rating": 4.7,
+   "rating_count": 5050,
+   "summary": "Folksy, longtime American fixture with family-style dishes & house-baked goods, plus a gift shop."
   }
  ]
 }
