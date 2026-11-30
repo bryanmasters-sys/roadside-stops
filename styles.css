@@ -39,7 +39,7 @@ main,.foot{max-width:720px;margin:0 auto;padding-left:max(16px,env(safe-area-ins
 .msg{color:var(--muted);font-size:14px}
 .msg.warn{color:var(--closed)}
 
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);font-weight:600;text-decoration:none;cursor:pointer;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font-weight:600;text-decoration:none;cursor:pointer;white-space:nowrap}
 .btn.primary{background:var(--sign);border-color:var(--sign);color:#fff}
 .btn.wide{width:100%;margin:8px 0 4px}
 .btn:active{transform:translateY(1px)}
@@ -81,7 +81,8 @@ details .note{color:var(--muted);margin:4px 0}
 .picks{display:grid;gap:6px;margin-top:8px}
 .pick{text-align:left;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--chip);cursor:pointer;min-height:44px}
 .pick small{display:block;color:var(--muted)}
-.trip-opts{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:12px 0 4px}
+.trip-opts{display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px;margin:12px 0 4px}
+.opt{display:inline-flex;flex-wrap:wrap;align-items:center;gap:8px}
 .dest{margin:10px 0 0;font-size:15px}
 .dest b{font-family:Overpass,system-ui,sans-serif}
 

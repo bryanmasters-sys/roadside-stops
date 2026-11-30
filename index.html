@@ -47,7 +47,7 @@
       <div id="trip-picks" class="picks"></div>
     </form>
     <div class="trip-opts">
-      <label for="trip-detour">Out of my way, at most</label>
+      <span class="opt"><label for="trip-detour">Out of my way, at most</label>
       <select id="trip-detour">
         <option value="5">5 min</option>
         <option value="10">10 min</option>
@@ -56,9 +56,9 @@
         <option value="30">30 min</option>
         <option value="45">45 min</option>
         <option value="60">1 hour</option>
-      </select>
-      <label for="trip-leave">Leaving</label>
-      <input id="trip-leave" type="time">
+      </select></span>
+      <span class="opt"><label for="trip-leave">Leaving at</label>
+      <input id="trip-leave" type="time"><small class="msg">blank = now</small></span>
     </div>
     <p id="trip-msg" class="msg"></p>
     <div id="trip-list" class="list"></div>
